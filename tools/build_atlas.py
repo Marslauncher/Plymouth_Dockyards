@@ -161,7 +161,6 @@ def kml_export(features, by_id, profiles):
             folders[area]=node(doc,'Folder');node(folders[area],'name',area)
         mark=node(folders[area],'Placemark',id=prop['id'])
         node(mark,'name',prop['name'])
-        node(mark,'styleUrl','#flag-' + prop['ownership_icon'])
         info=[prop['precision']+' · '+prop['area'],prop['method'],'']
         for country, roles in prop['ownership_links'].items():
             info.append(country + ' · ' + ', '.join(roles))
@@ -180,6 +179,7 @@ def kml_export(features, by_id, profiles):
         info.append('Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place='+prop['id'])
         info.extend(s['url'] for s in prop['sources'])
         node(mark,'description','\n'.join(info))
+        node(mark,'styleUrl','#flag-' + prop['ownership_icon'])
         ex=node(mark,'ExtendedData')
         for k in ['precision','method','countries','record_ids']:
             val=prop['records'] if k=='record_ids' else prop[k]

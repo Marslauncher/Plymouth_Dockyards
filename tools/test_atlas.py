@@ -32,6 +32,7 @@ with zipfile.ZipFile('data/Plymouth_Dockyards.kmz') as archive:
  assert {m.get('id') for m in packaged.findall('.//k:Placemark',ns)}=={p['id'] for p in places}
  styles={s.get('id'):s.findtext('k:IconStyle/k:Icon/k:href',namespaces=ns) for s in packaged.findall('.//k:Style',ns)}
  for mark in packaged.findall('.//k:Placemark',ns):
+  assert [child.tag.rsplit('}',1)[-1] for child in mark]==['name','description','styleUrl','ExtendedData','Point']
   key=mark.findtext('k:styleUrl',namespaces=ns).removeprefix('#')
   icon=archive.read(styles[key])
   assert icon.startswith(b'\x89PNG\r\n\x1a\n') and icon==Path('data/marker-icons',Path(styles[key]).name).read_bytes()

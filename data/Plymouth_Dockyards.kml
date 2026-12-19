@@ -70,7 +70,6 @@
       <name>Devonport &amp; Oceansgate</name>
       <Placemark id="devonport">
         <name>Devonport district</name>
-        <styleUrl>#flag-be-gb-us</styleUrl>
         <description>District · Devonport &amp; Oceansgate
 Shared Devonport neighbourhood reference for the active dockyard, naval base, mixed South Yard estate and associated interests. The point is the OS district label. Buildings and operational areas are represented at district level.
 
@@ -116,6 +115,7 @@ United Kingdom · Babcock. United States · M Subs parent.
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=devonport
 https://www.ordnancesurvey.co.uk/products/os-vectormap-district</description>
+        <styleUrl>#flag-be-gb-us</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>District</value>
@@ -139,7 +139,6 @@ https://www.ordnancesurvey.co.uk/products/os-vectormap-district</description>
       </Placemark>
       <Placemark id="endeavour">
         <name>Endeavour House</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Devonport &amp; Oceansgate
 The council gives this reference for its public office building at 2 Vivid Approach, asset C6492.
 
@@ -152,6 +151,7 @@ United Kingdom · local government
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=endeavour
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx
 https://www.plymouth.gov.uk/oceansgate-office-space</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -175,7 +175,6 @@ https://www.plymouth.gov.uk/oceansgate-office-space</description>
       </Placemark>
       <Placemark id="endurance-east">
         <name>Endurance Court · 4 Vivid Approach</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Devonport &amp; Oceansgate
 Units 1–7 occupy this terrace. The pin uses unit 4, council asset C6667, as a reference for the row.
 
@@ -187,6 +186,7 @@ United Kingdom · local government
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=endurance-east
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -210,7 +210,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="endurance-west">
         <name>Endurance Court · 6 Vivid Approach</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Devonport &amp; Oceansgate
 Units 8–14 occupy the second terrace. The pin uses the registered unit 8 reference, C6611.
 
@@ -222,6 +221,7 @@ United Kingdom · local government
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=endurance-west
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -245,7 +245,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="nesbitt">
         <name>Nesbitt House</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Devonport &amp; Oceansgate
 Council asset C6846 identifies the office building at 14 Vivid Approach.
 
@@ -257,6 +256,7 @@ United Kingdom · council leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=nesbitt
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -280,7 +280,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="discovery-east">
         <name>Discovery Court · 8 Vivid Approach</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Devonport &amp; Oceansgate
 Units 1–5 share this address. The pin uses unit 3, council asset C6803, to represent this block.
 
@@ -292,6 +291,7 @@ United Kingdom · council leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=discovery-east
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -315,7 +315,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="discovery-mid">
         <name>Discovery Court · 10 Vivid Approach</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Approximate · Devonport &amp; Oceansgate
 Units 6–12. C6931 has an outlying easting. This approximate point lies between the two verified neighbouring Discovery Court blocks and identifies the complex only.
 
@@ -327,6 +326,7 @@ United Kingdom · council leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=discovery-mid
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -350,7 +350,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="discovery-west">
         <name>Discovery Court · 12 Vivid Approach</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Devonport &amp; Oceansgate
 The council gives this group reference for units 13–15, asset C6932.
 
@@ -362,6 +361,7 @@ United Kingdom · council leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=discovery-west
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -388,7 +388,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       <name>Millbay</name>
       <Placemark id="millbay">
         <name>Millbay Docks &amp; ferry terminal</name>
-        <styleUrl>#flag-abp-b</styleUrl>
         <description>Site · Millbay
 Ferry-terminal visitor reference for the wider ABP estate. Investor entries describe interests in the port group, including one announced transaction.
 
@@ -443,6 +442,7 @@ France · operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=millbay
 https://www.franceferrybooker.co.uk/destination/plymouth-ferry-port
 https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferries-terminal-after-major-investment</description>
+        <styleUrl>#flag-abp-b</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -466,7 +466,6 @@ https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferr
       </Placemark>
       <Placemark id="king-point">
         <name>King Point Marina</name>
-        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <description>Site · Millbay
 Marina entrance reference, midway between the two published entrance positions for the inner basin.
 
@@ -491,6 +490,7 @@ United Kingdom · group. Canada · controlling-family and investor links. Guerns
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=king-point
 https://www.royalnavy.mod.uk/khm/plymouth/local-notices/general-directions/2025/plym-gd-010_25-king-point-marina
 https://kingpointmarina.co.uk/contact/</description>
+        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -514,7 +514,6 @@ https://kingpointmarina.co.uk/contact/</description>
       </Placemark>
       <Placemark id="marina-village">
         <name>Millbay Marina Village</name>
-        <styleUrl>#flag-unverified</styleUrl>
         <description>Site · Millbay
 Published marina location in Millbay. The inner-basin King Point Marina has a separate marker.
 
@@ -526,6 +525,7 @@ United Kingdom · management company
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=marina-village
 https://www.waterwayguide.com/marina/millbay-marina-village</description>
+        <styleUrl>#flag-unverified</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -552,7 +552,6 @@ https://www.waterwayguide.com/marina/millbay-marina-village</description>
       <name>Sutton Harbour &amp; the Barbican</name>
       <Placemark id="sutton">
         <name>Sutton Harbour Marina</name>
-        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <description>Site · Sutton Harbour &amp; the Barbican
 The harbour operator publishes this marina arrival reference. The Fish Quay has its own linked location.
 
@@ -576,6 +575,7 @@ United Kingdom · companies. Canada · controlling-family and investor links. Gu
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=sutton
 https://suttonharbourgroup.com/sutton-harbour-marina/</description>
+        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -599,7 +599,6 @@ https://suttonharbourgroup.com/sutton-harbour-marina/</description>
       </Placemark>
       <Placemark id="fish-quay">
         <name>Sutton Fish Quay</name>
-        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <description>Approximate · Sutton Harbour &amp; the Barbican
 The operating address is on Sutton Harbour. This point uses the Fish Quay postcode PL4 0LH as a general quayside reference.
 
@@ -624,6 +623,7 @@ United Kingdom · companies. Canada · controlling-family and investor links. Gu
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=fish-quay
 https://www.investplymouth.co.uk/fish-quay
 https://api.postcodes.io/postcodes/PL4%200LH</description>
+        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -647,7 +647,6 @@ https://api.postcodes.io/postcodes/PL4%200LH</description>
       </Placemark>
       <Placemark id="fish-office">
         <name>New Fish Market · office 1</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Sutton Harbour &amp; the Barbican
 Council asset C4816 supplies a location for the building containing office 1. The marker represents the building as a whole.
 
@@ -659,6 +658,7 @@ United Kingdom · council leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=fish-office
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -682,7 +682,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="sugar">
         <name>Sugar Quay</name>
-        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <description>Site · Sutton Harbour &amp; the Barbican
 The site investigation gives this centre point for the former East Quay boatyard on the east side of Sutton Harbour.
 
@@ -706,6 +705,7 @@ United Kingdom · group. Canada · controlling-family and investor links. Guerns
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=sugar
 https://planning.plymouth.gov.uk/online-applications/files/82EF51DD21A05181BE3EBA93BE2E3D70/pdf/20_02046_FUL-CONTAMINATION_ASSESSMENT-658089.pdf#page=6</description>
+        <styleUrl>#flag-sutton-ordinary</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -729,7 +729,6 @@ https://planning.plymouth.gov.uk/online-applications/files/82EF51DD21A05181BE3EB
       </Placemark>
       <Placemark id="barbican">
         <name>Barbican Landing Stage</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Sutton Harbour &amp; the Barbican
 Reference at the public landing stage. The nearby Commercial Wharf boathouses have a separate entry.
 
@@ -742,6 +741,7 @@ United Kingdom · statutory harbour authority
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=barbican
 https://www.geograph.org.uk/photo/7576120
 https://plymouthport.org.uk/commercial/port-facilities/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -765,7 +765,6 @@ https://plymouthport.org.uk/commercial/port-facilities/</description>
       </Placemark>
       <Placemark id="boathouses">
         <name>Commercial Wharf boathouses</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Sutton Harbour &amp; the Barbican
 The council records one reference for boathouses 1–18, asset C5625.
 
@@ -777,6 +776,7 @@ United Kingdom · local government
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=boathouses
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -800,7 +800,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="queen-anne">
         <name>Queen Anne’s Battery</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Sutton Harbour &amp; the Barbican
 Council asset C5609 supplies a representative point for the marina water area. The estate includes several interests.
 
@@ -813,6 +812,7 @@ United Kingdom · council interests and operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=queen-anne
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx
 https://www.mdlmarinas.co.uk/marinas/mdl-queen-annes-battery/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -839,7 +839,6 @@ https://www.mdlmarinas.co.uk/marinas/mdl-queen-annes-battery/</description>
       <name>Cattewater &amp; the Plym</name>
       <Placemark id="victoria">
         <name>Victoria Wharf</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Cattewater &amp; the Plym
 Published site grid reference SX 48949 53866. The point represents the wharf estate.
 
@@ -852,6 +851,7 @@ United Kingdom · corporate owner and operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=victoria
 https://www.wastebook.co.uk/directory/victoria-wharf-victoria-wharves-limited/
 https://plymouthport.org.uk/commercial/port-facilities/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -875,7 +875,6 @@ https://plymouthport.org.uk/commercial/port-facilities/</description>
       </Placemark>
       <Placemark id="corporation">
         <name>Corporation Wharf</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Approximate · Cattewater &amp; the Plym
 Approximate western River Plym waterfront location, read from the city ports strategy, figure 2.1, marker 9. It represents the wharf at neighbourhood scale.
 
@@ -888,6 +887,7 @@ United Kingdom · corporate owner and operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=corporation
 https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=11
 https://www.victoriagroup.co.uk/about-us/corporation-wharf/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -911,7 +911,6 @@ https://www.victoriagroup.co.uk/about-us/corporation-wharf/</description>
       </Placemark>
       <Placemark id="cattedown">
         <name>Cattedown district</name>
-        <styleUrl>#flag-gb-sg-us</styleUrl>
         <description>District · Cattewater &amp; the Plym
 The commercial wharves and terminal-company interests share the OS Cattedown neighbourhood reference. It represents the district as a whole.
 
@@ -930,6 +929,7 @@ United Kingdom · local companies. United States · Valero parent. Singapore · 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=cattedown
 https://www.ordnancesurvey.co.uk/products/os-vectormap-district
 https://plymouthport.org.uk/commercial/port-facilities/</description>
+        <styleUrl>#flag-gb-sg-us</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>District</value>
@@ -953,7 +953,6 @@ https://plymouthport.org.uk/commercial/port-facilities/</description>
       </Placemark>
       <Placemark id="oreston">
         <name>Oreston district · Turnquay Wharf</name>
-        <styleUrl>#flag-gb-us</styleUrl>
         <description>District · Cattewater &amp; the Plym
 Oreston neighbourhood reference for the joint interest at Turnquay. Turnquay and Turnchapel Wharf are separate properties.
 
@@ -967,6 +966,7 @@ United Kingdom · harbour authority and local company. United States · M Subs p
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=oreston
 https://www.ordnancesurvey.co.uk/products/os-vectormap-district
 https://planning.plymouth.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=ZZZZQRMMXE010</description>
+        <styleUrl>#flag-gb-us</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>District</value>
@@ -990,7 +990,6 @@ https://planning.plymouth.gov.uk/online-applications/applicationDetails.do?activ
       </Placemark>
       <Placemark id="pomphlett-jetty">
         <name>Pomphlett Jetty</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Cattewater &amp; the Plym
 Published planning reference for the Breakwater Road site, SX 50243 53958. The marine centre on Billacombe Road is a separate property.
 
@@ -1002,6 +1001,7 @@ United Kingdom · corporate owner
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=pomphlett-jetty
 https://docs.planning.org.uk/20250716/113/SY3XRAMMIUD00/2jzaur7bc10ag8w1.pdf#page=1</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1025,7 +1025,6 @@ https://docs.planning.org.uk/20250716/113/SY3XRAMMIUD00/2jzaur7bc10ag8w1.pdf#pag
       </Placemark>
       <Placemark id="haven-quay">
         <name>Yacht Haven Quay</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Cattewater &amp; the Plym
 The operator publishes this arrival reference for its dry-stack facility off Breakwater Road.
 
@@ -1037,6 +1036,7 @@ United Kingdom · family-owned group
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=haven-quay
 https://www.yachthavens.com/yacht-haven-quay-plymouth/getting-here</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1060,7 +1060,6 @@ https://www.yachthavens.com/yacht-haven-quay-plymouth/getting-here</description>
       </Placemark>
       <Placemark id="laira">
         <name>Laira Wharf boatyard</name>
-        <styleUrl>#flag-unverified</styleUrl>
         <description>Approximate · Cattewater &amp; the Plym
 The boatyard gives Faraday Road, PL4 0SR. The postcode locates the street serving the site.
 
@@ -1073,6 +1072,7 @@ United Kingdom · operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=laira
 https://www.plymouthboatyard.co.uk/contact/
 https://api.postcodes.io/postcodes/PL4%200SR</description>
+        <styleUrl>#flag-unverified</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -1096,7 +1096,6 @@ https://api.postcodes.io/postcodes/PL4%200SR</description>
       </Placemark>
       <Placemark id="pomphlett-quay">
         <name>Pomphlett Quay · Plymouth Marine Centre</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Approximate · Cattewater &amp; the Plym
 The business gives Billacombe Road, PL9 7HP. This street-level postcode reference is separate from Pomphlett Jetty.
 
@@ -1109,6 +1108,7 @@ United Kingdom · leaseholder
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=pomphlett-quay
 https://plymouthmarinecentre.com/contact-plymouth-marine/
 https://api.postcodes.io/postcodes/PL9%207HP</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -1135,7 +1135,6 @@ https://api.postcodes.io/postcodes/PL9%207HP</description>
       <name>Mount Batten &amp; Turnchapel</name>
       <Placemark id="turnchapel">
         <name>Turnchapel district</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>District · Mount Batten &amp; Turnchapel
 Village-level reference for the business park and its occupiers. The companies share one district location.
 
@@ -1152,6 +1151,7 @@ France · Thales. Netherlands · Fugro.
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=turnchapel
 https://www.ordnancesurvey.co.uk/products/os-vectormap-district
 https://www.turnchapelwharf.com/history</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>District</value>
@@ -1175,7 +1175,6 @@ https://www.turnchapelwharf.com/history</description>
       </Placemark>
       <Placemark id="plymouth-haven">
         <name>Plymouth Yacht Haven</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Mount Batten &amp; Turnchapel
 Published operator location for the marina at Shaw Way. Yacht Haven Quay is a separate dry-stack business.
 
@@ -1187,6 +1186,7 @@ United Kingdom · family-owned group
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=plymouth-haven
 https://www.yachthavens.com/plymouth-yacht-haven/getting-here</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1210,7 +1210,6 @@ https://www.yachthavens.com/plymouth-yacht-haven/getting-here</description>
       </Placemark>
       <Placemark id="mount-batten">
         <name>Mount Batten Watersports Centre</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Mount Batten &amp; Turnchapel
 The public watersports building reference is council asset C5961.
 
@@ -1223,6 +1222,7 @@ United Kingdom · public freeholder and charitable operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=mount-batten
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx
 https://mount-batten-centre.com/about/charity-trust/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1249,7 +1249,6 @@ https://mount-batten-centre.com/about/charity-trust/</description>
       <name>Royal William Yard</name>
       <Placemark id="royal-william">
         <name>Royal William Yard estate</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Royal William Yard
 Estate reference from council asset C6235. The marina and the named heritage buildings have their own positions.
 
@@ -1266,6 +1265,7 @@ United Kingdom · corporate leaseholder
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=royal-william
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx
 https://www.plymouth.gov.uk/royal-william-yard</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1289,7 +1289,6 @@ https://www.plymouth.gov.uk/royal-william-yard</description>
       </Placemark>
       <Placemark id="melville">
         <name>Melville Building</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Royal William Yard
 Historic England’s listed-building reference, SX 46122 53545.
 
@@ -1301,6 +1300,7 @@ United Kingdom · corporate leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=melville
 https://historicengland.org.uk/listing/the-list/list-entry/1378531</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1324,7 +1324,6 @@ https://historicengland.org.uk/listing/the-list/list-entry/1378531</description>
       </Placemark>
       <Placemark id="factory">
         <name>Factory Cooperage</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Royal William Yard
 The planning assessment gives SX 46062 53503 for the eastern half of this building.
 
@@ -1337,6 +1336,7 @@ United Kingdom · corporate leaseholder
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=factory
 https://docs.planning.org.uk/20250930/113/T2S19EMML1400/i3kljpp4hf7208t7.pdf#page=6
 https://royalwilliamyard.com/history-trail/factory-cooperage</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1360,7 +1360,6 @@ https://royalwilliamyard.com/history-trail/factory-cooperage</description>
       </Placemark>
       <Placemark id="clarence">
         <name>Clarence</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Royal William Yard
 The national planning data entry locates Clarence Store in the former victualling yard.
 
@@ -1372,6 +1371,7 @@ United Kingdom · estate freeholder. Nationalities of individual leaseholders ar
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=clarence
 https://www.planning.data.gov.uk/entity/31834189</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1395,7 +1395,6 @@ https://www.planning.data.gov.uk/entity/31834189</description>
       </Placemark>
       <Placemark id="brewhouse">
         <name>Brewhouse</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Royal William Yard
 Historic England’s listed-building reference, SX 46010 53570.
 
@@ -1407,6 +1406,7 @@ United Kingdom · estate freeholder. Nationalities of individual leaseholders ar
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=brewhouse
 https://historicengland.org.uk/listing/the-list/list-entry/1378528</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1430,7 +1430,6 @@ https://historicengland.org.uk/listing/the-list/list-entry/1378528</description>
       </Placemark>
       <Placemark id="mills">
         <name>Mills Bakery</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Building · Royal William Yard
 Historic England’s listed-building reference for Mills and Bakery, SX 46170 53639.
 
@@ -1442,6 +1441,7 @@ United Kingdom · estate freeholder. Nationalities of individual leaseholders ar
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=mills
 https://historicengland.org.uk/listing/the-list/list-entry/1378532</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Building</value>
@@ -1465,7 +1465,6 @@ https://historicengland.org.uk/listing/the-list/list-entry/1378532</description>
       </Placemark>
       <Placemark id="rwy-marina">
         <name>Royal William Yard Marina</name>
-        <styleUrl>#flag-unverified</styleUrl>
         <description>Site · Royal William Yard
 The listed dock-basin reference locates the marina within Royal William Yard.
 
@@ -1478,6 +1477,7 @@ United Kingdom · family-run operator
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=rwy-marina
 https://historicengland.org.uk/listing/the-list/list-entry/1378529
 https://www.royalwilliamyardmarina.co.uk/story.html</description>
+        <styleUrl>#flag-unverified</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1504,7 +1504,6 @@ https://www.royalwilliamyardmarina.co.uk/story.html</description>
       <name>Stonehouse</name>
       <Placemark id="western-king">
         <name>Western King</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Approximate · Stonehouse
 Area reference from the public open space at Western Kings. The separate registered lease extent would require its title plan.
 
@@ -1516,6 +1515,7 @@ United Kingdom · corporate leaseholder
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=western-king
 https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -1539,7 +1539,6 @@ https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-Li
       </Placemark>
       <Placemark id="stonehouse-pool">
         <name>Stonehouse Pool &amp; foreshore</name>
-        <styleUrl>#flag-be-gb-us</styleUrl>
         <description>Approximate · Stonehouse
 Historic England’s grid reference for the quay walls on the east side of Stonehouse Pool locates the waterfront. It is a reference for the pool and creek interests, whose title boundaries can differ.
 
@@ -1553,6 +1552,7 @@ United Kingdom · freeholder and leaseholder. United States · controlling inves
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=stonehouse-pool
 https://historicengland.org.uk/listing/the-list/list-entry/1386420</description>
+        <styleUrl>#flag-be-gb-us</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -1576,7 +1576,6 @@ https://historicengland.org.uk/listing/the-list/list-entry/1386420</description>
       </Placemark>
       <Placemark id="newport">
         <name>Newport Street yacht works</name>
-        <styleUrl>#flag-be-gb-us</styleUrl>
         <description>Approximate · Stonehouse
 The shipbuilder gives Newport Street, PL1 3QG. The pin uses the postcode reference for the site.
 
@@ -1591,6 +1590,7 @@ United Kingdom · freeholder and leaseholder. United States · controlling inves
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=newport
 https://www.princessyachts.com/contact/
 https://api.postcodes.io/postcodes/PL1%203QG</description>
+        <styleUrl>#flag-be-gb-us</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
@@ -1614,7 +1614,6 @@ https://api.postcodes.io/postcodes/PL1%203QG</description>
       </Placemark>
       <Placemark id="mayflower">
         <name>Mayflower Marina</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Site · Stonehouse
 Operator-published marina reference on Richmond Walk, 50°21.8′N 4°10.0′W.
 
@@ -1626,6 +1625,7 @@ United Kingdom · company owned by shareholders
 
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=mayflower
 https://mayflowermarina.co.uk/about/our-location/</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Site</value>
@@ -1649,7 +1649,6 @@ https://mayflowermarina.co.uk/about/our-location/</description>
       </Placemark>
       <Placemark id="blagdons">
         <name>Blagdon’s Boatyard</name>
-        <styleUrl>#flag-gb</styleUrl>
         <description>Approximate · Stonehouse
 The boatyard publishes its Richmond Walk address. The postcode PL1 4LN provides an approximate reference for the estate.
 
@@ -1662,6 +1661,7 @@ United Kingdom · yard business
 Open atlas: https://marslauncher.github.io/Plymouth_Dockyards/?place=blagdons
 https://www.blagdons.co.uk/contact
 https://api.postcodes.io/postcodes/PL1%204LN</description>
+        <styleUrl>#flag-gb</styleUrl>
         <ExtendedData>
           <Data name="precision">
             <value>Approximate</value>
