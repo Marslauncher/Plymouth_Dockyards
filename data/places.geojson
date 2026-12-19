@@ -1,0 +1,1544 @@
+{
+  "type": "FeatureCollection",
+  "name": "Plymouth waterfront locations",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "devonport",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.174133,
+          50.372504
+        ]
+      },
+      "properties": {
+        "id": "devonport",
+        "name": "Devonport district",
+        "area": "Devonport & Oceansgate",
+        "kind": "District",
+        "precision": "District",
+        "method": "Shared Devonport neighbourhood reference for the active dockyard, naval base, mixed South Yard estate and associated interests. The point is the OS district label. Buildings and operational areas are represented at district level.",
+        "records": [
+          "dev-01",
+          "dev-02",
+          "dev-03",
+          "dev-04",
+          "dev-05",
+          "dev-06",
+          "dev-11",
+          "dev-12",
+          "ten-01"
+        ],
+        "sources": [
+          {
+            "label": "Ordnance Survey place names",
+            "url": "https://www.ordnancesurvey.co.uk/products/os-vectormap-district"
+          }
+        ],
+        "countries": [
+          "Belgium",
+          "United Kingdom",
+          "United States"
+        ],
+        "interest_types": [
+          "Development",
+          "Group structure",
+          "Investment",
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "endeavour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.179133,
+          50.372033
+        ]
+      },
+      "properties": {
+        "id": "endeavour",
+        "name": "Endeavour House",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Building",
+        "method": "The council gives this reference for its public office building at 2 Vivid Approach, asset C6492.",
+        "records": [
+          "dev-07"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C6492",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          },
+          {
+            "label": "Oceansgate public offices",
+            "url": "https://www.plymouth.gov.uk/oceansgate-office-space"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "endurance-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.179829,
+          50.371894
+        ]
+      },
+      "properties": {
+        "id": "endurance-east",
+        "name": "Endurance Court · 4 Vivid Approach",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Site",
+        "method": "Units 1–7 occupy this terrace. The pin uses unit 4, council asset C6667, as a reference for the row.",
+        "records": [
+          "dev-08"
+        ],
+        "sources": [
+          {
+            "label": "Council assets C6610 and C6665–C6669",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "endurance-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.180327,
+          50.371696
+        ]
+      },
+      "properties": {
+        "id": "endurance-west",
+        "name": "Endurance Court · 6 Vivid Approach",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Site",
+        "method": "Units 8–14 occupy the second terrace. The pin uses the registered unit 8 reference, C6611.",
+        "records": [
+          "dev-08"
+        ],
+        "sources": [
+          {
+            "label": "Council assets C6611 and C6670–C6675",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nesbitt",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.181068,
+          50.371304
+        ]
+      },
+      "properties": {
+        "id": "nesbitt",
+        "name": "Nesbitt House",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Building",
+        "method": "Council asset C6846 identifies the office building at 14 Vivid Approach.",
+        "records": [
+          "dev-09"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C6846",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "discovery-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.180694,
+          50.371725
+        ]
+      },
+      "properties": {
+        "id": "discovery-east",
+        "name": "Discovery Court · 8 Vivid Approach",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Site",
+        "method": "Units 1–5 share this address. The pin uses unit 3, council asset C6803, to represent this block.",
+        "records": [
+          "dev-10"
+        ],
+        "sources": [
+          {
+            "label": "Council assets C6801–C6805",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "discovery-mid",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.181202,
+          50.371455
+        ]
+      },
+      "properties": {
+        "id": "discovery-mid",
+        "name": "Discovery Court · 10 Vivid Approach",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Approximate",
+        "method": "Units 6–12. C6931 has an outlying easting. This approximate point lies between the two verified neighbouring Discovery Court blocks and identifies the complex only.",
+        "records": [
+          "dev-10"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C6931 and neighbouring blocks",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "discovery-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.181681,
+          50.371185
+        ]
+      },
+      "properties": {
+        "id": "discovery-west",
+        "name": "Discovery Court · 12 Vivid Approach",
+        "area": "Devonport & Oceansgate",
+        "kind": "Workshops & offices",
+        "precision": "Site",
+        "method": "The council gives this group reference for units 13–15, asset C6932.",
+        "records": [
+          "dev-10"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C6932",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "millbay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.158544,
+          50.364711
+        ]
+      },
+      "properties": {
+        "id": "millbay",
+        "name": "Millbay Docks & ferry terminal",
+        "area": "Millbay",
+        "kind": "Ports & wharves",
+        "precision": "Site",
+        "method": "Ferry-terminal visitor reference for the wider ABP estate. Investor entries describe interests in the port group, including one announced transaction.",
+        "records": [
+          "port-01",
+          "abps-01",
+          "abps-02",
+          "abps-03",
+          "abps-04",
+          "abps-05",
+          "abps-06",
+          "ten-03"
+        ],
+        "sources": [
+          {
+            "label": "Plymouth ferry port location",
+            "url": "https://www.franceferrybooker.co.uk/destination/plymouth-ferry-port"
+          },
+          {
+            "label": "Port ownership and terminal",
+            "url": "https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferries-terminal-after-major-investment"
+          }
+        ],
+        "countries": [
+          "Australia",
+          "Canada",
+          "France",
+          "Jersey",
+          "Kuwait",
+          "Pooled funds",
+          "Singapore",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Group structure",
+          "Investment",
+          "Operation or occupation",
+          "Property rights",
+          "Proposed investment"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sutton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.132667,
+          50.366333
+        ]
+      },
+      "properties": {
+        "id": "sutton",
+        "name": "Sutton Harbour Marina",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "The harbour operator publishes this marina arrival reference. The Fish Quay has its own linked location.",
+        "records": [
+          "port-02"
+        ],
+        "sources": [
+          {
+            "label": "Harbour operator location",
+            "url": "https://suttonharbourgroup.com/sutton-harbour-marina/"
+          }
+        ],
+        "countries": [
+          "Canada",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Investment",
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fish-quay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.130972,
+          50.367147
+        ]
+      },
+      "properties": {
+        "id": "fish-quay",
+        "name": "Sutton Fish Quay",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Ports & wharves",
+        "precision": "Approximate",
+        "method": "The operating address is on Sutton Harbour. This point uses the Fish Quay postcode PL4 0LH as a general quayside reference.",
+        "records": [
+          "port-02"
+        ],
+        "sources": [
+          {
+            "label": "Fish Quay address",
+            "url": "https://www.investplymouth.co.uk/fish-quay"
+          },
+          {
+            "label": "Postcode reference",
+            "url": "https://api.postcodes.io/postcodes/PL4%200LH"
+          }
+        ],
+        "countries": [
+          "Canada",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Investment",
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fish-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.132061,
+          50.36732
+        ]
+      },
+      "properties": {
+        "id": "fish-office",
+        "name": "New Fish Market · office 1",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Workshops & offices",
+        "precision": "Building",
+        "method": "Council asset C4816 supplies a location for the building containing office 1. The marker represents the building as a whole.",
+        "records": [
+          "port-03"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C4816",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sugar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.130807,
+          50.369772
+        ]
+      },
+      "properties": {
+        "id": "sugar",
+        "name": "Sugar Quay",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Ports & wharves",
+        "precision": "Site",
+        "method": "The site investigation gives this centre point for the former East Quay boatyard on the east side of Sutton Harbour.",
+        "records": [
+          "port-04"
+        ],
+        "sources": [
+          {
+            "label": "Planning investigation, site reference",
+            "url": "https://planning.plymouth.gov.uk/online-applications/files/82EF51DD21A05181BE3EBA93BE2E3D70/pdf/20_02046_FUL-CONTAMINATION_ASSESSMENT-658089.pdf#page=6"
+          }
+        ],
+        "countries": [
+          "Canada",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Development",
+          "Investment",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "victoria",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.125191,
+          50.365261
+        ]
+      },
+      "properties": {
+        "id": "victoria",
+        "name": "Victoria Wharf",
+        "area": "Cattewater & the Plym",
+        "kind": "Ports & wharves",
+        "precision": "Site",
+        "method": "Published site grid reference SX 48949 53866. The point represents the wharf estate.",
+        "records": [
+          "port-05"
+        ],
+        "sources": [
+          {
+            "label": "Victoria Wharf site grid reference",
+            "url": "https://www.wastebook.co.uk/directory/victoria-wharf-victoria-wharves-limited/"
+          },
+          {
+            "label": "Harbour authority",
+            "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corporation",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.113224,
+          50.365245
+        ]
+      },
+      "properties": {
+        "id": "corporation",
+        "name": "Corporation Wharf",
+        "area": "Cattewater & the Plym",
+        "kind": "Ports & wharves",
+        "precision": "Approximate",
+        "method": "Approximate western River Plym waterfront location, read from the city ports strategy, figure 2.1, marker 9. It represents the wharf at neighbourhood scale.",
+        "records": [
+          "port-06"
+        ],
+        "sources": [
+          {
+            "label": "City ports strategy, figure 2.1",
+            "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=11"
+          },
+          {
+            "label": "Wharf operator",
+            "url": "https://www.victoriagroup.co.uk/about-us/corporation-wharf/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cattedown",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.118026,
+          50.36415
+        ]
+      },
+      "properties": {
+        "id": "cattedown",
+        "name": "Cattedown district",
+        "area": "Cattewater & the Plym",
+        "kind": "District",
+        "precision": "District",
+        "method": "The commercial wharves and terminal-company interests share the OS Cattedown neighbourhood reference. It represents the district as a whole.",
+        "records": [
+          "port-07",
+          "port-08"
+        ],
+        "sources": [
+          {
+            "label": "Ordnance Survey place names",
+            "url": "https://www.ordnancesurvey.co.uk/products/os-vectormap-district"
+          },
+          {
+            "label": "Harbour authority, commercial estates",
+            "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+          }
+        ],
+        "countries": [
+          "Singapore",
+          "United Kingdom",
+          "United States"
+        ],
+        "interest_types": [
+          "Group structure",
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "turnchapel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.117897,
+          50.358396
+        ]
+      },
+      "properties": {
+        "id": "turnchapel",
+        "name": "Turnchapel district",
+        "area": "Mount Batten & Turnchapel",
+        "kind": "District",
+        "precision": "District",
+        "method": "Village-level reference for the business park and its occupiers. The companies share one district location.",
+        "records": [
+          "port-09",
+          "ten-02"
+        ],
+        "sources": [
+          {
+            "label": "Ordnance Survey place names",
+            "url": "https://www.ordnancesurvey.co.uk/products/os-vectormap-district"
+          },
+          {
+            "label": "Turnchapel Wharf estate",
+            "url": "https://www.turnchapelwharf.com/history"
+          }
+        ],
+        "countries": [
+          "France",
+          "Netherlands",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oreston",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.107394,
+          50.361888
+        ]
+      },
+      "properties": {
+        "id": "oreston",
+        "name": "Oreston district · Turnquay Wharf",
+        "area": "Cattewater & the Plym",
+        "kind": "District",
+        "precision": "District",
+        "method": "Oreston neighbourhood reference for the joint interest at Turnquay. Turnquay and Turnchapel Wharf are separate properties.",
+        "records": [
+          "port-10"
+        ],
+        "sources": [
+          {
+            "label": "Ordnance Survey place names",
+            "url": "https://www.ordnancesurvey.co.uk/products/os-vectormap-district"
+          },
+          {
+            "label": "City planning record, Oreston",
+            "url": "https://planning.plymouth.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=ZZZZQRMMXE010"
+          }
+        ],
+        "countries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "interest_types": [
+          "Group structure",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pomphlett-jetty",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.107047,
+          50.366418
+        ]
+      },
+      "properties": {
+        "id": "pomphlett-jetty",
+        "name": "Pomphlett Jetty",
+        "area": "Cattewater & the Plym",
+        "kind": "Ports & wharves",
+        "precision": "Site",
+        "method": "Published planning reference for the Breakwater Road site, SX 50243 53958. The marine centre on Billacombe Road is a separate property.",
+        "records": [
+          "port-11"
+        ],
+        "sources": [
+          {
+            "label": "Planning site reference",
+            "url": "https://docs.planning.org.uk/20250716/113/SY3XRAMMIUD00/2jzaur7bc10ag8w1.pdf#page=1"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barbican",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.133605,
+          50.365052
+        ]
+      },
+      "properties": {
+        "id": "barbican",
+        "name": "Barbican Landing Stage",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Ports & wharves",
+        "precision": "Site",
+        "method": "Reference at the public landing stage. The nearby Commercial Wharf boathouses have a separate entry.",
+        "records": [
+          "port-12"
+        ],
+        "sources": [
+          {
+            "label": "Geograph, public landing stage",
+            "url": "https://www.geograph.org.uk/photo/7576120"
+          },
+          {
+            "label": "Harbour authority",
+            "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boathouses",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.13428,
+          50.365373
+        ]
+      },
+      "properties": {
+        "id": "boathouses",
+        "name": "Commercial Wharf boathouses",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Workshops & offices",
+        "precision": "Site",
+        "method": "The council records one reference for boathouses 1–18, asset C5625.",
+        "records": [
+          "port-13"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C5625",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "royal-william",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1647,
+          50.361464
+        ]
+      },
+      "properties": {
+        "id": "royal-william",
+        "name": "Royal William Yard estate",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Site",
+        "method": "Estate reference from council asset C6235. The marina and the named heritage buildings have their own positions.",
+        "records": [
+          "herit-01",
+          "herit-02"
+        ],
+        "sources": [
+          {
+            "label": "Council estate asset C6235",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          },
+          {
+            "label": "City heritage record",
+            "url": "https://www.plymouth.gov.uk/royal-william-yard"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "western-king",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.163895,
+          50.359519
+        ]
+      },
+      "properties": {
+        "id": "western-king",
+        "name": "Western King",
+        "area": "Stonehouse",
+        "kind": "Historic estate",
+        "precision": "Approximate",
+        "method": "Area reference from the public open space at Western Kings. The separate registered lease extent would require its title plan.",
+        "records": [
+          "herit-02"
+        ],
+        "sources": [
+          {
+            "label": "Council area reference C4610",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "melville",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.164779,
+          50.361643
+        ]
+      },
+      "properties": {
+        "id": "melville",
+        "name": "Melville Building",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Building",
+        "method": "Historic England’s listed-building reference, SX 46122 53545.",
+        "records": [
+          "herit-03"
+        ],
+        "sources": [
+          {
+            "label": "Historic England listing 1378531",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378531"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "factory",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.165604,
+          50.36125
+        ]
+      },
+      "properties": {
+        "id": "factory",
+        "name": "Factory Cooperage",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Building",
+        "method": "The planning assessment gives SX 46062 53503 for the eastern half of this building.",
+        "records": [
+          "herit-04"
+        ],
+        "sources": [
+          {
+            "label": "Planning assessment, table 1",
+            "url": "https://docs.planning.org.uk/20250930/113/T2S19EMML1400/i3kljpp4hf7208t7.pdf#page=6"
+          },
+          {
+            "label": "Yard history trail",
+            "url": "https://royalwilliamyard.com/history-trail/factory-cooperage"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "clarence",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.166895,
+          50.360825
+        ]
+      },
+      "properties": {
+        "id": "clarence",
+        "name": "Clarence",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Building",
+        "method": "The national planning data entry locates Clarence Store in the former victualling yard.",
+        "records": [
+          "herit-05"
+        ],
+        "sources": [
+          {
+            "label": "Planning Data, listed building",
+            "url": "https://www.planning.data.gov.uk/entity/31834189"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brewhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.166362,
+          50.361838
+        ]
+      },
+      "properties": {
+        "id": "brewhouse",
+        "name": "Brewhouse",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Building",
+        "method": "Historic England’s listed-building reference, SX 46010 53570.",
+        "records": [
+          "herit-05"
+        ],
+        "sources": [
+          {
+            "label": "Historic England listing 1378528",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378528"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mills",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.164143,
+          50.3625
+        ]
+      },
+      "properties": {
+        "id": "mills",
+        "name": "Mills Bakery",
+        "area": "Royal William Yard",
+        "kind": "Historic estate",
+        "precision": "Building",
+        "method": "Historic England’s listed-building reference for Mills and Bakery, SX 46170 53639.",
+        "records": [
+          "herit-05"
+        ],
+        "sources": [
+          {
+            "label": "Historic England listing 1378532",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378532"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stonehouse-pool",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.163236,
+          50.366358
+        ]
+      },
+      "properties": {
+        "id": "stonehouse-pool",
+        "name": "Stonehouse Pool & foreshore",
+        "area": "Stonehouse",
+        "kind": "Marinas & boatyards",
+        "precision": "Approximate",
+        "method": "Historic England’s grid reference for the quay walls on the east side of Stonehouse Pool locates the waterfront. It is a reference for the pool and creek interests, whose title boundaries can differ.",
+        "records": [
+          "herit-06"
+        ],
+        "sources": [
+          {
+            "label": "Historic England, Stonehouse Pool waterfront",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1386420"
+          }
+        ],
+        "countries": [
+          "Belgium",
+          "United Kingdom",
+          "United States"
+        ],
+        "interest_types": [
+          "Investment",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newport",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.163149,
+          50.369062
+        ]
+      },
+      "properties": {
+        "id": "newport",
+        "name": "Newport Street yacht works",
+        "area": "Stonehouse",
+        "kind": "Marinas & boatyards",
+        "precision": "Approximate",
+        "method": "The shipbuilder gives Newport Street, PL1 3QG. The pin uses the postcode reference for the site.",
+        "records": [
+          "herit-06"
+        ],
+        "sources": [
+          {
+            "label": "Princess Yachts address",
+            "url": "https://www.princessyachts.com/contact/"
+          },
+          {
+            "label": "Postcode reference",
+            "url": "https://api.postcodes.io/postcodes/PL1%203QG"
+          }
+        ],
+        "countries": [
+          "Belgium",
+          "United Kingdom",
+          "United States"
+        ],
+        "interest_types": [
+          "Investment",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "plymouth-haven",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.123372,
+          50.357972
+        ]
+      },
+      "properties": {
+        "id": "plymouth-haven",
+        "name": "Plymouth Yacht Haven",
+        "area": "Mount Batten & Turnchapel",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "Published operator location for the marina at Shaw Way. Yacht Haven Quay is a separate dry-stack business.",
+        "records": [
+          "civil-01"
+        ],
+        "sources": [
+          {
+            "label": "Operator location",
+            "url": "https://www.yachthavens.com/plymouth-yacht-haven/getting-here"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haven-quay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.109,
+          50.364444
+        ]
+      },
+      "properties": {
+        "id": "haven-quay",
+        "name": "Yacht Haven Quay",
+        "area": "Cattewater & the Plym",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "The operator publishes this arrival reference for its dry-stack facility off Breakwater Road.",
+        "records": [
+          "civil-01"
+        ],
+        "sources": [
+          {
+            "label": "Operator location",
+            "url": "https://www.yachthavens.com/yacht-haven-quay-plymouth/getting-here"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.155367,
+          50.365167
+        ]
+      },
+      "properties": {
+        "id": "king-point",
+        "name": "King Point Marina",
+        "area": "Millbay",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "Marina entrance reference, midway between the two published entrance positions for the inner basin.",
+        "records": [
+          "civil-02"
+        ],
+        "sources": [
+          {
+            "label": "King Point Marina, public directions",
+            "url": "https://www.royalnavy.mod.uk/khm/plymouth/local-notices/general-directions/2025/plym-gd-010_25-king-point-marina"
+          },
+          {
+            "label": "Marina operator",
+            "url": "https://kingpointmarina.co.uk/contact/"
+          }
+        ],
+        "countries": [
+          "Canada",
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Investment",
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "queen-anne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.129058,
+          50.364947
+        ]
+      },
+      "properties": {
+        "id": "queen-anne",
+        "name": "Queen Anne’s Battery",
+        "area": "Sutton Harbour & the Barbican",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "Council asset C5609 supplies a representative point for the marina water area. The estate includes several interests.",
+        "records": [
+          "civil-03"
+        ],
+        "sources": [
+          {
+            "label": "Council marina records",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          },
+          {
+            "label": "Marina operator",
+            "url": "https://www.mdlmarinas.co.uk/marinas/mdl-queen-annes-battery/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mayflower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.166667,
+          50.363333
+        ]
+      },
+      "properties": {
+        "id": "mayflower",
+        "name": "Mayflower Marina",
+        "area": "Stonehouse",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "Operator-published marina reference on Richmond Walk, 50°21.8′N 4°10.0′W.",
+        "records": [
+          "civil-04"
+        ],
+        "sources": [
+          {
+            "label": "Mayflower Marina location",
+            "url": "https://mayflowermarina.co.uk/about/our-location/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Investment",
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blagdons",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.170717,
+          50.36571
+        ]
+      },
+      "properties": {
+        "id": "blagdons",
+        "name": "Blagdon’s Boatyard",
+        "area": "Stonehouse",
+        "kind": "Marinas & boatyards",
+        "precision": "Approximate",
+        "method": "The boatyard publishes its Richmond Walk address. The postcode PL1 4LN provides an approximate reference for the estate.",
+        "records": [
+          "civil-05"
+        ],
+        "sources": [
+          {
+            "label": "Boatyard address",
+            "url": "https://www.blagdons.co.uk/contact"
+          },
+          {
+            "label": "Postcode reference",
+            "url": "https://api.postcodes.io/postcodes/PL1%204LN"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "laira",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.111252,
+          50.367659
+        ]
+      },
+      "properties": {
+        "id": "laira",
+        "name": "Laira Wharf boatyard",
+        "area": "Cattewater & the Plym",
+        "kind": "Marinas & boatyards",
+        "precision": "Approximate",
+        "method": "The boatyard gives Faraday Road, PL4 0SR. The postcode locates the street serving the site.",
+        "records": [
+          "civil-06"
+        ],
+        "sources": [
+          {
+            "label": "Boatyard address",
+            "url": "https://www.plymouthboatyard.co.uk/contact/"
+          },
+          {
+            "label": "Postcode reference",
+            "url": "https://api.postcodes.io/postcodes/PL4%200SR"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pomphlett-quay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.105862,
+          50.367262
+        ]
+      },
+      "properties": {
+        "id": "pomphlett-quay",
+        "name": "Pomphlett Quay · Plymouth Marine Centre",
+        "area": "Cattewater & the Plym",
+        "kind": "Marinas & boatyards",
+        "precision": "Approximate",
+        "method": "The business gives Billacombe Road, PL9 7HP. This street-level postcode reference is separate from Pomphlett Jetty.",
+        "records": [
+          "civil-07"
+        ],
+        "sources": [
+          {
+            "label": "Marine centre address",
+            "url": "https://plymouthmarinecentre.com/contact-plymouth-marine/"
+          },
+          {
+            "label": "Postcode reference",
+            "url": "https://api.postcodes.io/postcodes/PL9%207HP"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Property rights"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rwy-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.164812,
+          50.362371
+        ]
+      },
+      "properties": {
+        "id": "rwy-marina",
+        "name": "Royal William Yard Marina",
+        "area": "Royal William Yard",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "The listed dock-basin reference locates the marina within Royal William Yard.",
+        "records": [
+          "civil-08"
+        ],
+        "sources": [
+          {
+            "label": "Historic England, dock basin",
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378529"
+          },
+          {
+            "label": "Marina operator",
+            "url": "https://www.royalwilliamyardmarina.co.uk/story.html"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marina-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.151017,
+          50.363333
+        ]
+      },
+      "properties": {
+        "id": "marina-village",
+        "name": "Millbay Marina Village",
+        "area": "Millbay",
+        "kind": "Marinas & boatyards",
+        "precision": "Site",
+        "method": "Published marina location in Millbay. The inner-basin King Point Marina has a separate marker.",
+        "records": [
+          "civil-09"
+        ],
+        "sources": [
+          {
+            "label": "Waterway Guide, marina location",
+            "url": "https://www.waterwayguide.com/marina/millbay-marina-village"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-batten",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.127422,
+          50.359814
+        ]
+      },
+      "properties": {
+        "id": "mount-batten",
+        "name": "Mount Batten Watersports Centre",
+        "area": "Mount Batten & Turnchapel",
+        "kind": "Marinas & boatyards",
+        "precision": "Building",
+        "method": "The public watersports building reference is council asset C5961.",
+        "records": [
+          "civil-10"
+        ],
+        "sources": [
+          {
+            "label": "Council asset C5961",
+            "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+          },
+          {
+            "label": "Centre operator",
+            "url": "https://mount-batten-centre.com/about/charity-trust/"
+          }
+        ],
+        "countries": [
+          "United Kingdom"
+        ],
+        "interest_types": [
+          "Operation or occupation",
+          "Property rights"
+        ]
+      }
+    }
+  ]
+}

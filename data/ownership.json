@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "dev-01",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Devonport Royal Dockyard",
+    "title": "Estate ownership",
+    "holder": "Devonport Royal Dockyard Limited, part of Babcock International Group plc",
+    "description": "United Kingdom · corporate owner",
+    "evidence": "The Office for Nuclear Regulation identifies Babcock as owner and operator of the main refit and workshop estate. The company’s immediate parent is Babcock Marine (Devonport) Limited. The Secretary of State for Defence holds a special share with voting rights in specified circumstances. Babcock acquired the dockyard company’s parent in 2007 following privatisation in 1997.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Nuclear regulator · ownership",
+        "url": "https://www.onr.org.uk/our-work/what-we-regulate/defence/defence-sites/devoport-royal-dockyard"
+      },
+      {
+        "label": "Dockyard company · parent companies",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02077752/filing-history/MzUzODkzNzYzNmFkaXF6a2N4/document#page=60"
+      },
+      {
+        "label": "Dockyard company · special share",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02077752/filing-history/MzUzODkzNzYzNmFkaXF6a2N4/document#page=60"
+      },
+      {
+        "label": "Babcock · London stock listing",
+        "url": "https://www.babcockinternational.com/investors/shareholder-centre/shareholder-faqs/"
+      },
+      {
+        "label": "Office of Fair Trading · 2007 acquisition",
+        "url": "https://assets.publishing.service.gov.uk/media/555de3c840f0b669c40000d1/Babcock.pdf"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-02",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Shareholders in Babcock International Group plc",
+    "title": "Listed-company voting interests",
+    "holder": "Capital Group, BlackRock and Artisan Partners",
+    "description": "United States · reporting investment managers. The parent company is British.",
+    "evidence": "The 31 March 2026 disclosure listed Capital Group at 6.70%, BlackRock at 6.29% and Artisan at 5.20%. Subsequent notices reported Artisan at 4.96% on 23 October and BlackRock at 5.57% on 9 December, including financial instruments. These are dated notifications of minority voting interests. Fund clients can be resident in many countries.",
+    "interests": {
+      "United States": [
+        "Investment"
+      ],
+      "United Kingdom": [
+        "Group structure"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Babcock · FY2026 major interests",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02342138/filing-history/MzUzODQ5MDg5NWFkaXF6a2N4/document#page=183"
+      },
+      {
+        "label": "Babcock · December voting rights",
+        "url": "https://www.lse.co.uk/rns/holdings-in-company-6btxr8utkwadmdy.html"
+      },
+      {
+        "label": "Babcock · October voting rights",
+        "url": "https://www.londonstockexchange.com/en/news/article/BAB/holding-s-in-company/d920-b5-3d-3a-80-4ad6b1"
+      },
+      {
+        "label": "Capital Group · headquarters",
+        "url": "https://www.capitalgroup.com/about-us/news-room/capital-group-completes-purchase-of-downtown-los-angeles-headquarters.html"
+      },
+      {
+        "label": "Artisan · headquarters",
+        "url": "https://www.artisanpartners.com/sustainability/sustainability-at-artisan-partners.html"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-03",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "HM Naval Base Devonport",
+    "title": "Government ownership",
+    "holder": "UK Ministry of Defence",
+    "description": "United Kingdom · government",
+    "evidence": "The regulator attributes the adjoining naval-base estate to the Ministry of Defence. The Royal Navy is the service occupying the base. This estate-level description does not assign a separate title to each building.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Nuclear regulator · ownership",
+        "url": "https://www.onr.org.uk/our-work/what-we-regulate/defence/defence-sites/devoport-royal-dockyard"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-04",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Morice Yard",
+    "title": "Government ownership",
+    "holder": "UK Ministry of Defence",
+    "description": "United Kingdom · government",
+    "evidence": "Historic England identifies the Ministry as the owner of Morice Yard and Babcock as the maintainer of its buildings. This is a named part of the naval estate above.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Historic England · Devonport estate",
+        "url": "https://historicengland.org.uk/images-books/publications/twentieth-century-naval-dockyards-devonport-portsmouth-characterisation-report/part2-twentieth-century-naval-dockyards-devonport-portsmouth-characterisation/#page=1"
+      },
+      {
+        "label": "Nuclear regulator · ownership",
+        "url": "https://www.onr.org.uk/our-work/what-we-regulate/defence/defence-sites/devoport-royal-dockyard"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-05",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Retained South Yard land",
+    "title": "Government ownership",
+    "holder": "UK Ministry of Defence",
+    "description": "United Kingdom · government",
+    "evidence": "The Freeport identifies the Ministry as the majority landowner within the South Yard tax site. It leases some property to commercial occupiers. The wider Oceansgate Enterprise Zone also includes council freeholds.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Freeport · South Yard landowners",
+        "url": "https://pasdfreeport.com/wp-content/uploads/2024/11/PASD-Freeport-Annual-Report-23-24.pdf#page=4"
+      },
+      {
+        "label": "Freeport business case · tenure",
+        "url": "https://pasdfreeport.com/wp-content/uploads/2023/08/Plymouth-and-South-Devon-Freeport-public-facing-Full-Business-Case-final-version.pdf#page=66"
+      },
+      {
+        "label": "Joint Local Plan · paragraph 4.131",
+        "url": "https://www.southhams.gov.uk/sites/default/files/2023-12/CD-A-01%20Joint%20Local%20Plan.pdf#page=115"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-06",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Princess Yachts’ South Yard shipyard",
+    "title": "Freehold",
+    "holder": "Princess Yachts Limited",
+    "description": "United Kingdom · freeholder. United States · controlling investor. Belgium · minority investor.",
+    "evidence": "The filed schedule includes freehold DN622400. The Freeport identifies Princess as a landowner in its own right. KPS Capital Partners controls the UK company. Brussels-based Cobepa discloses a continuing minority stake. Historic England records Princess taking over No. 3 Slip in 2011.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ],
+      "United States": [
+        "Investment"
+      ],
+      "Belgium": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Princess · filed property schedule",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06409725/filing-history/MzM3MzI5MDQ1M2FkaXF6a2N4/document#page=11"
+      },
+      {
+        "label": "Freeport · Princess Yachts land",
+        "url": "https://pasdfreeport.com/sites/"
+      },
+      {
+        "label": "Princess · controlling parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06409725/filing-history/MzU0NjQ3ODAxMGFkaXF6a2N4/document#page=29"
+      },
+      {
+        "label": "Cobepa · minority stake",
+        "url": "https://www.cobepa.com/en/Investments/Princess-Yachts"
+      },
+      {
+        "label": "Cobepa · headquarters",
+        "url": "https://www.cobepa.com/en/Contact"
+      },
+      {
+        "label": "Historic England · No. 3 Slip",
+        "url": "https://historicengland.org.uk/images-books/publications/twentieth-century-naval-dockyards-devonport-portsmouth-characterisation-report/part2-twentieth-century-naval-dockyards-devonport-portsmouth-characterisation/#page=27"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-07",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Endeavour House, Oceansgate Phase 1",
+    "title": "Freehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · local government",
+    "evidence": "Council asset C6492 covers the office building and land. Individual offices can be let to occupiers.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "City Council · office freehold",
+        "url": "https://www.plymouth.gov.uk/oceansgate-office-space"
+      },
+      {
+        "label": "Invest Plymouth · buildings by phase",
+        "url": "https://www.investplymouth.co.uk/oceansgate"
+      }
+    ],
+    "places": [
+      "endeavour"
+    ]
+  },
+  {
+    "id": "dev-08",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Endurance Court, Oceansgate Phase 1",
+    "title": "Freehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · local government",
+    "evidence": "Two terraces contain 14 industrial units. Council assets C6610, C6611 and C6665–C6675 cover units 1–14, with units 6 and 7 recorded together. The council advertises occupational leases.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "City Council · industrial freehold",
+        "url": "https://www.plymouth.gov.uk/oceansgate-business-space"
+      },
+      {
+        "label": "Invest Plymouth · buildings by phase",
+        "url": "https://www.investplymouth.co.uk/oceansgate"
+      }
+    ],
+    "places": [
+      "endurance-east",
+      "endurance-west"
+    ]
+  },
+  {
+    "id": "dev-09",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Nesbitt House, Oceansgate Phase 2",
+    "title": "Leasehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · council leaseholder",
+    "evidence": "The council records the office building as leasehold, asset C6846. The Freeport business case separately records a long council lease from the Ministry of Defence over part of South Yard.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "Invest Plymouth · buildings by phase",
+        "url": "https://www.investplymouth.co.uk/oceansgate"
+      },
+      {
+        "label": "Freeport business case · tenure",
+        "url": "https://pasdfreeport.com/wp-content/uploads/2023/08/Plymouth-and-South-Devon-Freeport-public-facing-Full-Business-Case-final-version.pdf#page=66"
+      }
+    ],
+    "places": [
+      "nesbitt"
+    ]
+  },
+  {
+    "id": "dev-10",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Discovery Court, Oceansgate Phase 2",
+    "title": "Leasehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · council leaseholder",
+    "evidence": "The 15 units are listed under council assets C6801–C6805, C6931 and C6932. The register describes unit 1 as a land interest, units 2–5 as land and buildings, and units 6–15 as building-only interests. All are marked leasehold.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "Invest Plymouth · buildings by phase",
+        "url": "https://www.investplymouth.co.uk/oceansgate"
+      },
+      {
+        "label": "City Council · Phase 2 lettings",
+        "url": "https://www.plymouth.gov.uk/news/phase-2-oceansgate-now-fully-let"
+      }
+    ],
+    "places": [
+      "discovery-east",
+      "discovery-mid",
+      "discovery-west"
+    ]
+  },
+  {
+    "id": "dev-11",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Old Fire Station and former Pay Office",
+    "title": "Heritage occupation",
+    "holder": "Devonport Naval Heritage Centre",
+    "description": "United Kingdom · heritage use. individual property titles unverified",
+    "evidence": "The Royal Navy and Historic England identify the heritage use of these buildings. The National Museum of the Royal Navy describes responsibility for the collection. Those records do not identify a separate building freeholder.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Royal Navy · heritage buildings",
+        "url": "https://www.royalnavy.mod.uk/news/2024/march/18/20240318-devonports-heritage-area-reopens-after-winter-revamp"
+      },
+      {
+        "label": "Historic England · museum occupation",
+        "url": "https://historicengland.org.uk/images-books/publications/twentieth-century-naval-dockyards-devonport-portsmouth-characterisation-report/part1-twentieth-century-naval-dockyards-devonport-portsmouth-characterisation#page=114"
+      },
+      {
+        "label": "Naval museum · collection",
+        "url": "https://www.royalnavymuseums.org.uk/news/statement-regarding-national-museum-royal-navy-and-devonport"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "dev-12",
+    "group": "Devonport Royal Dockyard and South Yard",
+    "name": "Oceansgate Phase 3.1 innovation barns",
+    "title": "Development project",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · developer",
+    "evidence": "The council’s 2026 decision concerns construction at South Yard. The decision establishes the developer and project. It does not establish completion, an occupier or the freehold of each barn.",
+    "interests": {
+      "United Kingdom": [
+        "Development"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City Council · Phase 3.1 decision",
+        "url": "https://democracy.plymouth.gov.uk/mgIssueHistoryHome.aspx?IId=115581&Opt=0"
+      },
+      {
+        "label": "Invest Plymouth · buildings by phase",
+        "url": "https://www.investplymouth.co.uk/oceansgate"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "port-01",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Millbay Docks and international ferry terminal",
+    "title": "Estate ownership",
+    "holder": "Associated British Ports (ABP)",
+    "description": "United Kingdom · port owner/operator. Jersey · holding company. Canada, Singapore, Kuwait and pooled funds · investors.",
+    "evidence": "The council identifies ABP as owner and operator of the docks, including the port where Brittany Ferries runs services. The shareholder breakdown appears below. King Point Marina has a separate operating interest.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ],
+      "Jersey": [
+        "Group structure"
+      ],
+      "Canada": [
+        "Investment"
+      ],
+      "Singapore": [
+        "Investment"
+      ],
+      "Kuwait": [
+        "Investment"
+      ],
+      "Pooled funds": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Invest Plymouth · Millbay ownership",
+        "url": "https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferries-terminal-after-major-investment"
+      },
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      },
+      {
+        "label": "Harbour commissioners · ports",
+        "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "port-02",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Sutton Harbour, Sutton Harbour Marina and Fish Quay",
+    "title": "Estate ownership",
+    "holder": "Sutton Harbour Company, within Sutton Harbour Group Limited",
+    "description": "United Kingdom · companies. Canada · controlling-family and investor links.",
+    "evidence": "FB Investors LLP held 75.38% on 10 September 2026. It is controlled by the Beinhaker family. Its members include UK entities and Canada’s 1895 Management Holdings ULC. The group became a private limited company in October 2026. Baylys Wharf appears in a company property schedule as DN306997. Individual units may carry separate leases.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ],
+      "Canada": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Sutton Harbour · shareholders and properties",
+        "url": "https://suttonharbourgroup.com/investors/"
+      },
+      {
+        "label": "Companies House · re-registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02425189/filing-history"
+      },
+      {
+        "label": "Companies House · LLP members",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/OC419889/officers"
+      },
+      {
+        "label": "Companies House · directors",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02425189/officers"
+      },
+      {
+        "label": "Sutton Harbour · Fishmarket title",
+        "url": "https://suttonharbourgroup.com/uploads/files/Amendment-and-Restatement-Agreement-min.pdf#page=135"
+      }
+    ],
+    "places": [
+      "sutton",
+      "fish-quay"
+    ]
+  },
+  {
+    "id": "port-03",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "New Fish Market, office 1",
+    "title": "Leasehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · council leaseholder",
+    "evidence": "At Sutton Fish Quay, council asset C4816 records a building-only leasehold in this office. The fishing-harbour group holds the wider estate interest.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "Sutton Harbour · fisheries",
+        "url": "https://suttonharbourgroup.com/wp-content/uploads/2025/10/SHG-ANNUAL-REPORT-2025.pdf#page=4"
+      }
+    ],
+    "places": [
+      "fish-office"
+    ]
+  },
+  {
+    "id": "port-04",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Sugar Quay / former East Quay Boatyard",
+    "title": "Former boatyard",
+    "holder": "Sutton Harbour Group",
+    "description": "United Kingdom · group. Canada · controlling-family and investor links.",
+    "evidence": "The 2025 group accounts record the former East Quay boatyard as development inventory. The company later announced an asset-disposal programme. A current parcel title would establish whether a subsequent conveyance has occurred.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Development"
+      ],
+      "Canada": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Sutton Harbour · former boatyard",
+        "url": "https://suttonharbourgroup.com/wp-content/uploads/2025/10/SHG-ANNUAL-REPORT-2025.pdf#page=43"
+      },
+      {
+        "label": "Sutton Harbour · shareholders and properties",
+        "url": "https://suttonharbourgroup.com/investors/"
+      },
+      {
+        "label": "Sutton Harbour · asset-disposal announcement",
+        "url": "https://www.londonstockexchange.com/en/news/article/SUH/strategic-review-and-proposed-cancellation/17761643"
+      }
+    ],
+    "places": [
+      "sugar"
+    ]
+  },
+  {
+    "id": "port-05",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Victoria Wharf",
+    "title": "Freehold",
+    "holder": "Victoria Group Holdings Limited / Victoria Group",
+    "description": "United Kingdom · corporate owner and operator",
+    "evidence": "The holding company’s filed charge names the freehold premises, buildings and fixtures under DN45989. The city ports strategy also names the company as a landowner. A later group filing identifies Victoria Group Investments Limited as parent.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Victoria Group · freehold title",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06959771/charges/eX83fNqlYayIi7qIcDFjZWlJ79M"
+      },
+      {
+        "label": "City ports strategy · landowners",
+        "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
+      },
+      {
+        "label": "Victoria Group · corporate ownership",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/15712788/filing-history/MzUxMDQ1NTg5OWFkaXF6a2N4/document#page=31"
+      }
+    ],
+    "places": [
+      "victoria"
+    ]
+  },
+  {
+    "id": "port-06",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Corporation Wharf",
+    "title": "Estate ownership",
+    "holder": "Victoria Group",
+    "description": "United Kingdom · corporate owner and operator",
+    "evidence": "The harbour commissioners expressly attribute ownership to the Victoria Group. The group runs the wharf. The sources reviewed do not identify a separate title number for this site.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Harbour commissioners · wharf ownership",
+        "url": "https://plymouthport.org.uk/vessels-visit-marks-plymouths-first-export-to-north-america/"
+      },
+      {
+        "label": "Victoria Group · operating sites",
+        "url": "https://www.victoriagroup.co.uk/about-us/"
+      },
+      {
+        "label": "Victoria Group · corporate ownership",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/15712788/filing-history/MzUxMDQ1NTg5OWFkaXF6a2N4/document#page=31"
+      }
+    ],
+    "places": [
+      "corporation"
+    ]
+  },
+  {
+    "id": "port-07",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Cattedown Wharves",
+    "title": "Freehold",
+    "holder": "Cattedown Wharves Limited, part of James Fisher and Sons plc",
+    "description": "United Kingdom · corporate owner",
+    "evidence": "The company’s property filings identify the wharf freehold, DN418275. The group’s other interests and the adjacent terminal businesses are separate holdings.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Cattedown Wharves · title",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/00165445/filing-history/MzQzNjk3OTQ1NGFkaXF6a2N4/document#page=1"
+      },
+      {
+        "label": "Companies House · Cattedown freehold",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/00165445/charges"
+      },
+      {
+        "label": "Cattedown Wharves · UK parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/00165445/filing-history/MzM1MjI5NzMwOGFkaXF6a2N4/document#page=20"
+      }
+    ],
+    "places": [
+      "cattedown"
+    ]
+  },
+  {
+    "id": "port-08",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Cattedown commercial terminal interests",
+    "title": "Terminal ownership / operation",
+    "holder": "Valero Logistics UK Limited and Greenergy Terminals Limited",
+    "description": "United Kingdom · local companies. United States · Valero parent. Singapore · Greenergy parent.",
+    "evidence": "The council identifies both operators, and the port strategy lists Valero and Greenergy as landowners. Filed accounts identify Valero Energy Corporation in the US and Trafigura Control Holdings Pte Ltd in Singapore. The records do not apportion individual buildings between them.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ],
+      "United States": [
+        "Group structure"
+      ],
+      "Singapore": [
+        "Group structure"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City Council · terminal operators",
+        "url": "https://www.plymouth.gov.uk/cattedown-fuel-distribution-depot"
+      },
+      {
+        "label": "City ports strategy · landowners",
+        "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
+      },
+      {
+        "label": "Valero Logistics UK · parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/08589245/filing-history/MzUzNzg1MjQ4MGFkaXF6a2N4/document#page=37"
+      },
+      {
+        "label": "Valero · US incorporation",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02203164/filing-history/MzUzODUyMTczNmFkaXF6a2N4/document#page=24"
+      },
+      {
+        "label": "Greenergy Terminals · parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06615825/filing-history/MzQ4MjQ4Mzg2OWFkaXF6a2N4/document#page=23"
+      }
+    ],
+    "places": [
+      "cattedown"
+    ]
+  },
+  {
+    "id": "port-09",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Turnchapel Wharf, former Royal Marines site",
+    "title": "Freehold",
+    "holder": "Turnchapel Wharf Limited / Yacht Havens Group",
+    "description": "United Kingdom · family-owned group",
+    "evidence": "The group acquired the freehold in 2014. Its subsidiaries include Turnchapel Wharf Limited. Individual marine businesses occupy space on the estate.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Yacht Havens · Turnchapel freehold",
+        "url": "https://www.turnchapelwharf.com/news/turnchapel-wharf-the-story-so-far"
+      },
+      {
+        "label": "Yacht Havens · group companies",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02281758/filing-history/MzQ5MTI3NDQ3OWFkaXF6a2N4/document#page=28"
+      },
+      {
+        "label": "Yacht Havens · family ownership",
+        "url": "https://www.yachthavens.com/news/rupert-wagstaff-appointed-to-yacht-havens-group-board-in-new-role"
+      },
+      {
+        "label": "City ports strategy · landowners",
+        "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
+      }
+    ],
+    "places": [
+      "turnchapel"
+    ]
+  },
+  {
+    "id": "port-10",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Turnquay Wharf, Duke’s Cottage property",
+    "title": "Joint acquisition",
+    "holder": "Cattewater Harbour Commissioners and M Subs Limited",
+    "description": "United Kingdom · harbour authority and local company. United States · M Subs parent.",
+    "evidence": "The commissioners report jointly acquiring the Duke’s Cottage property in January 2025. M Subs has a US parent, Submergence Group LLC. This joint venture is on a different property from Yacht Havens’ Turnchapel Wharf. The sources do not specify percentage interests.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ],
+      "United States": [
+        "Group structure"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Harbour commissioners · Turnquay acquisition",
+        "url": "https://plymouthport.org.uk/wp-content/uploads/2025/12/Annual-Report-2024-2025_FINAL.pdf#page=21"
+      },
+      {
+        "label": "Harbour commissioners · commercial properties",
+        "url": "https://plymouthport.org.uk/commercial-property/"
+      },
+      {
+        "label": "M Subs · ultimate parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05874602/filing-history/MzU0ODU0Mjc4MmFkaXF6a2N4/document#page=43"
+      }
+    ],
+    "places": [
+      "oreston"
+    ]
+  },
+  {
+    "id": "port-11",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Pomphlett Jetty",
+    "title": "Mixed freehold and leasehold",
+    "holder": "RIG Plymouth Limited / Recycle It Global",
+    "description": "United Kingdom · corporate owner",
+    "evidence": "RIG acquired the terminal from Aggregate Industries in October 2024. RIG Plymouth’s charge covers a freehold property at the jetty. The planning statement describes both freehold and leasehold parts of the site.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Pomphlett planning statement · tenure",
+        "url": "https://docs.planning.org.uk/20250716/113/SY3XRAMMIUD00/h6anhjm5dwadr9ej.pdf#page=4"
+      },
+      {
+        "label": "RIG Plymouth · freehold charge",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/15646067/charges"
+      },
+      {
+        "label": "RIG Plymouth · group control",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/15646067/persons-with-significant-control"
+      },
+      {
+        "label": "RIG · UK registration",
+        "url": "https://rig-uk.com/contact-us/"
+      }
+    ],
+    "places": [
+      "pomphlett-jetty"
+    ]
+  },
+  {
+    "id": "port-12",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Barbican Landing Stage",
+    "title": "Facility ownership",
+    "holder": "Cattewater Harbour Commissioners",
+    "description": "United Kingdom · statutory harbour authority",
+    "evidence": "The commissioners’ accounts identify them as owner of the landing stage. The council surrendered its sublease, returning management of the whole facility to the commissioners. This holding is separate from neighbouring Commercial Wharf property.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Harbour commissioners · landing stage",
+        "url": "https://plymouthport.org.uk/wp-content/uploads/2024/09/2023-24-Cattewater-consol-accounts-00294.pdf#page=18"
+      },
+      {
+        "label": "Harbour commissioners · ports",
+        "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+      }
+    ],
+    "places": [
+      "barbican"
+    ]
+  },
+  {
+    "id": "port-13",
+    "group": "Commercial docks, wharves and fishing harbour",
+    "name": "Commercial Wharf boathouses",
+    "title": "Freehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · local government",
+    "evidence": "The council register identifies boathouses 1–18 as freehold land and buildings under C5625. C6615 identifies freehold land in front of the boathouses. These entries concern the underlying council interests.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "City Council · property register",
+        "url": "https://www.plymouth.gov.uk/council-land-and-property"
+      }
+    ],
+    "places": [
+      "boathouses"
+    ]
+  },
+  {
+    "id": "abps-01",
+    "group": "Who owns the Millbay port group?",
+    "name": "Canada Pension Plan Investment Board",
+    "title": "Group equity · 33.88%",
+    "holder": "CPP Investments",
+    "description": "Canada · pension investor",
+    "evidence": "ABP’s note 16 gives 33.88% in the B ordinary and preference share columns. The October sale announcement describes CPP’s total stake as 33.9%.",
+    "interests": {
+      "Canada": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      },
+      {
+        "label": "IFM / CPP / OMERS · sale terms",
+        "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "abps-02",
+    "group": "Who owns the Millbay port group?",
+    "name": "Ontario Municipal Employees Retirement System",
+    "title": "Group equity · 30.00%",
+    "holder": "OMERS, through Borealis holding companies",
+    "description": "Canada · pension investor",
+    "evidence": "The two holdings of 22.10% and 7.90% add to 30.00% of the ordinary shares. The proposed sale covers both holdings.",
+    "interests": {
+      "Canada": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      },
+      {
+        "label": "IFM / CPP / OMERS · sale terms",
+        "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "abps-03",
+    "group": "Who owns the Millbay port group?",
+    "name": "Cheyne Walk Investment Pte Limited",
+    "title": "Group equity · 20.00%",
+    "holder": "GIC (Ventures) Pte Limited",
+    "description": "Singapore · sovereign investment group",
+    "evidence": "ABP attributes 20.00% to the GIC vehicle. GIC is owned by the Government of Singapore.",
+    "interests": {
+      "Singapore": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      },
+      {
+        "label": "GIC · ownership",
+        "url": "https://www.gic.com.sg/who-we-are/faqs/"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "abps-04",
+    "group": "Who owns the Millbay port group?",
+    "name": "Wren House Infrastructure LP",
+    "title": "Group equity · 10.00%",
+    "holder": "Kuwait Investment Authority",
+    "description": "Kuwait · sovereign investment authority",
+    "evidence": "ABP identifies Wren House as controlled by the Kuwait Investment Authority and reports its stake as 10.00%.",
+    "interests": {
+      "Kuwait": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "abps-05",
+    "group": "Who owns the Millbay port group?",
+    "name": "Anchorage Ports LLP",
+    "title": "Group equity · 6.12%",
+    "holder": "Three Hermes infrastructure funds",
+    "description": "Pooled funds · ultimate investor countries undisclosed",
+    "evidence": "ABP names Federated Hermes Diversified Infrastructure Fund LP, Hermes Infrastructure Fund I LP and Hermes Infrastructure (Alaska) LP. The filing supplies no country split for their underlying investors.",
+    "interests": {
+      "Pooled funds": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "ABP · ownership, note 16",
+        "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "abps-06",
+    "group": "Who owns the Millbay port group?",
+    "name": "IFM-managed fund",
+    "title": "Proposed acquisition · 63.9%",
+    "holder": "Fund managed by IFM Investors",
+    "description": "Australia and United Kingdom · ownership of the fund manager",
+    "evidence": "CPP and OMERS agreed a sale on 21 October 2026, subject to approvals, with completion expected in the first half of 2027. The announced figure is rounded. IFM says it is owned by Australian pension funds and the UK’s Nest. The fund’s own underlying investor mix is undisclosed.",
+    "interests": {
+      "Australia": [
+        "Proposed investment"
+      ],
+      "United Kingdom": [
+        "Proposed investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "IFM / CPP / OMERS · sale terms",
+        "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  },
+  {
+    "id": "herit-01",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Royal William Yard estate",
+    "title": "Freehold",
+    "holder": "Plymouth City Council",
+    "description": "United Kingdom · local government",
+    "evidence": "Council asset C6235 records freehold land and buildings subject to a ground lease. The former Royal Navy victualling yard now includes homes, offices and commercial premises. Individual flats and businesses can have their own lease interests.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "City Council · former victualling yard",
+        "url": "https://www.plymouth.gov.uk/royal-william-yard"
+      },
+      {
+        "label": "Urban Splash · four leasehold titles",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05716197/charges/B_GDC17xsPey8XHUJLsMPJIzRVw"
+      }
+    ],
+    "places": [
+      "royal-william"
+    ]
+  },
+  {
+    "id": "herit-02",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Royal William Yard estate lease and Western King",
+    "title": "Leasehold",
+    "holder": "Urban Splash (RWY) Limited",
+    "description": "United Kingdom · corporate leaseholder",
+    "evidence": "The filed schedule identifies the Royal William Yard estate lease as DN616612 and the Western King lease as DN616614.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Urban Splash · four leasehold titles",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05716197/charges/B_GDC17xsPey8XHUJLsMPJIzRVw"
+      },
+      {
+        "label": "Urban Splash · corporate accounts",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/11704307/filing-history/MzQ4MTEwODI0MmFkaXF6a2N4/document#page=35"
+      }
+    ],
+    "places": [
+      "royal-william",
+      "western-king"
+    ]
+  },
+  {
+    "id": "herit-03",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Melville Building",
+    "title": "Leasehold",
+    "holder": "Urban Splash (Melville) Limited",
+    "description": "United Kingdom · corporate leaseholder",
+    "evidence": "The company filing identifies the building’s leasehold title as DN689318.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Urban Splash · four leasehold titles",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05716197/charges/B_GDC17xsPey8XHUJLsMPJIzRVw"
+      },
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      }
+    ],
+    "places": [
+      "melville"
+    ]
+  },
+  {
+    "id": "herit-04",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Factory Cooperage",
+    "title": "Leasehold",
+    "holder": "Urban Splash (Factory Cooperage) Limited",
+    "description": "United Kingdom · corporate leaseholder",
+    "evidence": "The common security filing identifies the Factory Cooperage building lease as DN765653.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Urban Splash · four leasehold titles",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05716197/charges/B_GDC17xsPey8XHUJLsMPJIzRVw"
+      },
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      }
+    ],
+    "places": [
+      "factory"
+    ]
+  },
+  {
+    "id": "herit-05",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Clarence, Brewhouse and Mills Bakery",
+    "title": "Residential / commercial leases",
+    "holder": "Plymouth City Council estate freehold with separate lease interests",
+    "description": "United Kingdom · estate freeholder. Nationalities of individual leaseholders are unverified.",
+    "evidence": "The council identifies these as converted buildings. A filed Clarence flat lease illustrates how an individual property title sits below the yard freehold. Equivalent rights in any other flat or shop must be checked on its own register.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "City Council · former victualling yard",
+        "url": "https://www.plymouth.gov.uk/royal-william-yard"
+      },
+      {
+        "label": "Companies House · example unit lease",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/14979627/charges/3hS6XN661aBWjDhLoERIcQSEZsk"
+      },
+      {
+        "label": "Mills Bakery · converted apartments",
+        "url": "https://www.langtownandcountry.com/property/mills-bakery-royal-william-yard-plymouth/"
+      }
+    ],
+    "places": [
+      "clarence",
+      "brewhouse",
+      "mills"
+    ]
+  },
+  {
+    "id": "herit-06",
+    "group": "Royal William Yard and Stonehouse",
+    "name": "Stonehouse Pool and Newport Street yacht works",
+    "title": "Freehold and foreshore lease",
+    "holder": "Princess Yachts Limited",
+    "description": "United Kingdom · freeholder and leaseholder. United States · controlling investor. Belgium · minority investor.",
+    "evidence": "The property schedule distinguishes the Stonehouse Pool freehold DN461336 and Newport Street premises DN236153 from the adjoining foreshore and bed of Stonehouse Pool and Creek, leasehold DN389669.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ],
+      "United States": [
+        "Investment"
+      ],
+      "Belgium": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Princess · filed property schedule",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06409725/filing-history/MzM3MzI5MDQ1M2FkaXF6a2N4/document#page=11"
+      },
+      {
+        "label": "Princess · controlling parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06409725/filing-history/MzU0NjQ3ODAxMGFkaXF6a2N4/document#page=29"
+      },
+      {
+        "label": "Cobepa · minority stake",
+        "url": "https://www.cobepa.com/en/Investments/Princess-Yachts"
+      },
+      {
+        "label": "Cobepa · headquarters",
+        "url": "https://www.cobepa.com/en/Contact"
+      }
+    ],
+    "places": [
+      "stonehouse-pool",
+      "newport"
+    ]
+  },
+  {
+    "id": "civil-01",
+    "group": "Civil boatyards and marinas",
+    "name": "Plymouth Yacht Haven and Yacht Haven Quay",
+    "title": "Yard and marina ownership",
+    "holder": "Plymouth Yacht Haven Limited and Yacht Haven Quay Limited / Yacht Havens Group",
+    "description": "United Kingdom · family-owned group",
+    "evidence": "The group identifies both Plymouth operations as its own marina and dry-stack businesses. The cited records establish group ownership of the businesses. They do not specify the tenure of every building or water area.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Yacht Havens · three Plymouth sites",
+        "url": "https://www.turnchapelwharf.com/history"
+      },
+      {
+        "label": "Yacht Havens · group companies",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02281758/filing-history/MzQ5MTI3NDQ3OWFkaXF6a2N4/document#page=28"
+      },
+      {
+        "label": "Yacht Havens · family ownership",
+        "url": "https://www.yachthavens.com/news/rupert-wagstaff-appointed-to-yacht-havens-group-board-in-new-role"
+      }
+    ],
+    "places": [
+      "plymouth-haven",
+      "haven-quay"
+    ]
+  },
+  {
+    "id": "civil-02",
+    "group": "Civil boatyards and marinas",
+    "name": "King Point Marina, Millbay",
+    "title": "Marina business and lease",
+    "holder": "Sutton Harbour Group / Sutton Harbour Services Limited",
+    "description": "United Kingdom · group. Canada · controlling-family and investor links.",
+    "evidence": "The city identifies the group as marina owner/operator. The group disclosed that the marina was being prepared for sale. A 2023 filing identifies Princess Yachts as tenant of part of the inner basin through March 2028. A completed sale was not verified by the review date.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ],
+      "Canada": [
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Invest Plymouth · King Point",
+        "url": "https://www.investplymouth.co.uk/news/plymouth-marina-expands-leisure-berths"
+      },
+      {
+        "label": "Sutton Harbour · King Point sale process",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02425189/filing-history/MzQ4MzIzNjcyNGFkaXF6a2N4/document#page=4"
+      },
+      {
+        "label": "Princess · inner-basin lease",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/00856633/filing-history/MzM4NDMxMDIxNWFkaXF6a2N4/document#page=8"
+      },
+      {
+        "label": "Sutton Harbour · shareholders and properties",
+        "url": "https://suttonharbourgroup.com/investors/"
+      }
+    ],
+    "places": [
+      "king-point"
+    ]
+  },
+  {
+    "id": "civil-03",
+    "group": "Civil boatyards and marinas",
+    "name": "Queen Anne’s Battery marina and boatyard",
+    "title": "Mixed council interests / marina operator",
+    "holder": "Plymouth City Council and Marina Developments Limited (MDL)",
+    "description": "United Kingdom · council interests and operator",
+    "evidence": "The council holds freehold parcels C5610, C5611 and C5613, and a leasehold in submerged land, C5609. Marina Developments operates the marina and belongs to the Iliffe family’s Yattendon Group. The council entries cover identified parcels.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      },
+      {
+        "label": "MDL · Queen Anne’s Battery",
+        "url": "https://www.mdlmarinas.co.uk/marinas/mdl-queen-annes-battery/"
+      },
+      {
+        "label": "Yattendon · group ownership",
+        "url": "https://www.yattendongroup.co.uk/"
+      }
+    ],
+    "places": [
+      "queen-anne"
+    ]
+  },
+  {
+    "id": "civil-04",
+    "group": "Civil boatyards and marinas",
+    "name": "Mayflower Marina and boatyard, Richmond Walk",
+    "title": "Marina business ownership",
+    "holder": "Sailport plc",
+    "description": "United Kingdom · company owned by shareholders",
+    "evidence": "The marina reports that most shareholders are berth holders. The city identifies Sailport as a landowner. The cited material does not establish that all the berths or seabed are freehold.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation",
+        "Investment"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Mayflower · berth-holder ownership",
+        "url": "https://mayflowermarina.co.uk/about/sailport-shares/"
+      },
+      {
+        "label": "Sailport · filed accounts",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/01422153/filing-history/MzU0NTQ1OTc1MmFkaXF6a2N4/document#page=28"
+      },
+      {
+        "label": "City ports strategy · landowners",
+        "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
+      }
+    ],
+    "places": [
+      "mayflower"
+    ]
+  },
+  {
+    "id": "civil-05",
+    "group": "Civil boatyards and marinas",
+    "name": "Blagdon’s Boatyard, Richmond Walk",
+    "title": "Family business / long lease",
+    "holder": "Blagdon family business",
+    "description": "United Kingdom · yard business",
+    "evidence": "The yard describes its independent repair and storage business. A 2026 letting for Unit D states that the estate is held on a long lease. The superior freeholder is unverified.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Blagdon’s · yard history",
+        "url": "https://www.blagdons.co.uk/about"
+      },
+      {
+        "label": "Boatyard · business ownership",
+        "url": "https://www.linkedin.com/company/blagdons-boatyard-%26-chandlery"
+      },
+      {
+        "label": "Property particulars · long lease",
+        "url": "https://www.loopnet.co.uk/listing/richmond-walk-plymouth/41419699/"
+      }
+    ],
+    "places": [
+      "blagdons"
+    ]
+  },
+  {
+    "id": "civil-06",
+    "group": "Civil boatyards and marinas",
+    "name": "Laira Wharf boatyard",
+    "title": "Boatyard operation",
+    "holder": "Plymouth Boatyard and Marina Ltd.",
+    "description": "United Kingdom · operator",
+    "evidence": "The company and its website confirm the Laira Wharf operation. The underlying landowner is unverified.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Plymouth Boatyard · Laira Wharf",
+        "url": "https://www.plymouthboatyard.co.uk/contact/"
+      },
+      {
+        "label": "Companies House · boatyard operator",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/06213336"
+      }
+    ],
+    "places": [
+      "laira"
+    ]
+  },
+  {
+    "id": "civil-07",
+    "group": "Civil boatyards and marinas",
+    "name": "Pomphlett Quay, Plymouth Marine Centre",
+    "title": "Leasehold",
+    "holder": "Plymouth Marine Limited",
+    "description": "United Kingdom · leaseholder",
+    "evidence": "The filed charge identifies a leasehold at the Billacombe Road yard, title DN538969. Pomphlett Jetty on Breakwater Road is a separate facility held by RIG.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Plymouth Marine · leasehold title",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04661601/filing-history/MzQ0ODM0OTgwMGFkaXF6a2N4/document#page=48"
+      },
+      {
+        "label": "Companies House · Plymouth Marine",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/04661601"
+      },
+      {
+        "label": "Plymouth Marine · Pomphlett Quay",
+        "url": "https://plymouthmarinecentre.com/contact-plymouth-marine/"
+      }
+    ],
+    "places": [
+      "pomphlett-quay"
+    ]
+  },
+  {
+    "id": "civil-08",
+    "group": "Civil boatyards and marinas",
+    "name": "Royal William Yard Marina",
+    "title": "Marina operation",
+    "holder": "Oceanic Marine Group / Royal William Yard Marina",
+    "description": "United Kingdom · family-run operator",
+    "evidence": "The marina identifies itself as part of the Plymouth and southeast Cornwall family business. The council separately records the Royal William Yard freehold.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Royal William Yard Marina · group",
+        "url": "https://www.royalwilliamyardmarina.co.uk/story.html"
+      },
+      {
+        "label": "City asset list · 18 Sep 2026 (Excel)",
+        "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
+      }
+    ],
+    "places": [
+      "rwy-marina"
+    ]
+  },
+  {
+    "id": "civil-09",
+    "group": "Civil boatyards and marinas",
+    "name": "Millbay Marina Village",
+    "title": "Residents’ management",
+    "holder": "Millbay Marina Village Management Company Limited",
+    "description": "United Kingdom · management company",
+    "evidence": "The local sailing association lists the marina’s management. Companies House identifies a residents’ property-management company. The underlying freeholder is unverified. This is a separate site from King Point Marina.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Port of Plymouth Sailing Association · marinas",
+        "url": "https://www.ppsa.org.uk/moorings-links"
+      },
+      {
+        "label": "Companies House · residents’ management",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/02280646"
+      }
+    ],
+    "places": [
+      "marina-village"
+    ]
+  },
+  {
+    "id": "civil-10",
+    "group": "Civil boatyards and marinas",
+    "name": "Mount Batten Watersports Centre",
+    "title": "Freehold and long lease",
+    "holder": "Plymouth City Council / Mount Batten Centre",
+    "description": "United Kingdom · public freeholder and charitable operator",
+    "evidence": "The city’s capital business case identifies the council freehold and a long lease to the Centre. The Mount Batten Centre Charity Trust describes the charitable operating arrangements.",
+    "interests": {
+      "United Kingdom": [
+        "Property rights",
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "City Council · Mount Batten tenure",
+        "url": "https://democracy.plymouth.gov.uk/documents/g11587/Public%20reports%20pack%20Thursday%2015-Jan-2026%20Delegated%20Decisions.pdf?T=10#page=15"
+      },
+      {
+        "label": "Mount Batten · charity trust",
+        "url": "https://mount-batten-centre.com/about/charity-trust/"
+      }
+    ],
+    "places": [
+      "mount-batten"
+    ]
+  },
+  {
+    "id": "ten-01",
+    "group": "Other companies using the waterfront",
+    "name": "Babcock and M Subs at South Yard",
+    "title": "Tenant interests",
+    "holder": "Babcock group and M Subs Limited",
+    "description": "United Kingdom · Babcock. United States · M Subs parent.",
+    "evidence": "The Freeport reports Babcock leasing MoD space in South Yard and documents M Subs’ lease. Babcock separately owns the Royal Dockyard estate. Submergence Group LLC is the US parent of M Subs.",
+    "interests": {
+      "United Kingdom": [
+        "Operation or occupation"
+      ],
+      "United States": [
+        "Group structure"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Freeport · South Yard landowners",
+        "url": "https://pasdfreeport.com/wp-content/uploads/2024/11/PASD-Freeport-Annual-Report-23-24.pdf#page=4"
+      },
+      {
+        "label": "Freeport · South Yard lease",
+        "url": "https://pasdfreeport.com/south-yard/"
+      },
+      {
+        "label": "M Subs · ultimate parent",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/05874602/filing-history/MzU0ODU0Mjc4MmFkaXF6a2N4/document#page=43"
+      }
+    ],
+    "places": [
+      "devonport"
+    ]
+  },
+  {
+    "id": "ten-02",
+    "group": "Other companies using the waterfront",
+    "name": "Thales and Fugro at Turnchapel Wharf",
+    "title": "Commercial occupiers",
+    "holder": "Thales group and Fugro N.V.",
+    "description": "France · Thales. Netherlands · Fugro.",
+    "evidence": "The estate directory identifies both businesses. Thales is based in France and Fugro has its corporate seat in the Netherlands. Yacht Havens holds the wharf freehold.",
+    "interests": {
+      "France": [
+        "Operation or occupation"
+      ],
+      "Netherlands": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Turnchapel Wharf · tenant directory",
+        "url": "https://www.turnchapelwharf.com/business-directory"
+      },
+      {
+        "label": "Thales · country of registration",
+        "url": "https://www.thalesgroup.com/sites/default/files/2025-08/Thales-Universal-Registration-Document-2024-EN.pdf#page=240"
+      },
+      {
+        "label": "Fugro · corporate seat",
+        "url": "https://financialfilings.com/filings/fugro-nv/annual-report-esef/2026/32910910/"
+      },
+      {
+        "label": "Yacht Havens · Turnchapel freehold",
+        "url": "https://www.turnchapelwharf.com/news/turnchapel-wharf-the-story-so-far"
+      }
+    ],
+    "places": [
+      "turnchapel"
+    ]
+  },
+  {
+    "id": "ten-03",
+    "group": "Other companies using the waterfront",
+    "name": "Brittany Ferries at Millbay",
+    "title": "Ferry operator",
+    "holder": "Brittany Ferries",
+    "description": "France · operator",
+    "evidence": "Brittany Ferries traces its ownership to Breton farming groups. The terminal is on ABP’s dock estate and ABP, the ferry company and the council partnered on the terminal upgrade.",
+    "interests": {
+      "France": [
+        "Operation or occupation"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Brittany Ferries · shareholders",
+        "url": "https://www.brittany-ferries.co.uk/information/about/brittany-ferries"
+      },
+      {
+        "label": "Invest Plymouth · Millbay ownership",
+        "url": "https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferries-terminal-after-major-investment"
+      }
+    ],
+    "places": [
+      "millbay"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f6f4eb">
+<title>Plymouth Dockyards · Waterfront ownership atlas</title>
+<meta name="description" content="Explore ownership along Plymouth's waterfront. An interactive map links properties to landowners, operators, investors and original public records.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<script>try{const a=localStorage.getItem('plymouth-theme');document.documentElement.dataset.mode=['dark','light'].includes(a)?a:'system'}catch(e){document.documentElement.dataset.mode='system'}</script>
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/atlas.css">
+<script defer src="assets/vendor/leaflet/leaflet.js"></script>
+<script defer src="assets/basemap.js"></script>
+<script defer src="assets/catalog.js"></script>
+<script defer src="assets/atlas.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="ico-map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></symbol>
+<symbol id="ico-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="ico-book" viewBox="0 0 24 24"><path d="M5 4h14v16H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m-2 13a2 2 0 0 1 2-2h13M8 8h8"/></symbol>
+<symbol id="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+<symbol id="ico-moon" viewBox="0 0 24 24"><path d="M20 15.1A8.6 8.6 0 0 1 8.9 4a8.8 8.8 0 1 0 11.1 11.1Z"/></symbol>
+<symbol id="ico-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="ico-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="ico-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="ico-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+<symbol id="ico-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-3 1.5-1.5a4.2 4.2 0 0 1 6 6L17 12m-4 6-1.5 1.5a4.2 4.2 0 0 1-6-6L7 12"/></symbol>
+<symbol id="ico-fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="ico-layers" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5zM3 13l9 5 9-5M3 17l9 5 9-5"/></symbol>
+<symbol id="ico-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="ico-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m-1-5-6 6M10 20H4v-6m1 5 6-6"/></symbol>
+<symbol id="ico-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="ico-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></symbol>
+<symbol id="ico-chevron" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to the atlas</a>
+<header class="mast">
+ <a class="brand" href="?view=atlas" data-nav="atlas"><img src="assets/mark.svg" width="37" height="37" alt=""><span>Plymouth <b>Dockyards</b></span></a>
+ <nav aria-label="Main navigation"><button data-nav="atlas" aria-current="page"><svg><use href="#ico-map"/></svg>Atlas</button><button data-nav="countries"><svg><use href="#ico-globe"/></svg>Countries</button><button data-nav="register"><svg><use href="#ico-book"/></svg>Register</button><button data-nav="sources"><svg><use href="#ico-info"/></svg>Sources</button></nav>
+ <div class="theme-wrap"><button id="theme-open" class="theme-btn" aria-expanded="false" aria-controls="theme-menu" title="Colour theme"><svg><use href="#ico-sun"/></svg><span>Theme</span></button>
+ <div id="theme-menu" class="popover theme-menu" hidden><strong>Colour theme</strong><div role="group" aria-label="Colour theme"><button data-mode="system">Use device setting</button><button data-mode="light">Light</button><button data-mode="dark">Dark</button></div></div></div>
+</header>
+<main id="main">
+<div class="heading"><div><div class="eyebrow"><span class="rule"></span><span>Plymouth Sound</span><span class="tiny-dot">/</span>Devon, England</div>
+<h1 id="page-title">Waterfront ownership</h1><p id="page-intro">Explore the properties, companies and countries behind Plymouth’s waterfront.</p></div>
+<div class="edition"><span class="edition-rule"></span><span>Register edition</span><time datetime="2026-12-19">19 Dec 2026</time></div></div>
+<noscript>Enable JavaScript to use the atlas, or <a href="Plymouth_Dockyard_Ownership.html">read the complete ownership register</a>.</noscript>
+<section id="filter-bar" class="filters" aria-label="Filter the map and register">
+ <label class="search"><svg aria-hidden="true"><use href="#ico-search"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search places, companies or records" placeholder="Search a place or company…"><kbd>/</kbd></label>
+ <label class="select-box"><span>Country or fund</span><select id="country"><option value="">All countries &amp; funds</option></select><svg aria-hidden="true"><use href="#ico-chevron"/></svg></label>
+ <label class="select-box"><span>Type of interest</span><select id="interest"><option value="">All interests</option></select><svg aria-hidden="true"><use href="#ico-chevron"/></svg></label>
+ <button id="clear" class="text-btn">Reset filters</button>
+</section>
+<div id="atlas-view" class="atlas-layout">
+ <section id="map-panel" class="map-panel" aria-label="Plymouth waterfront map">
+ <div id="map" aria-label="Interactive map of Plymouth. Use the location list for keyboard access to every property." tabindex="0"></div>
+ <div class="map-tools">
+ <div class="underlay"><label class="view-picker"><svg aria-hidden="true"><use href="#ico-map"/></svg><select id="area" aria-label="Zoom to a waterfront area"><option value="">Whole waterfront</option></select><svg aria-hidden="true"><use href="#ico-chevron"/></svg></label></div>
+ <div class="map-controls"><button id="layers-open" class="square" aria-label="Map layers and legend" aria-expanded="false" aria-controls="layer-menu" title="Layers & legend"><svg><use href="#ico-layers"/></svg></button><button id="expand" class="square" title="Expand map" aria-label="Expand map" aria-pressed="false"><svg><use href="#ico-expand"/></svg></button></div></div>
+ <div id="layer-menu" class="popover layers-menu" hidden><strong>Map layers</strong><label><input id="toggle-labels" type="checkbox" checked> Place names</label><label><input id="toggle-roads" type="checkbox" checked> Streets</label><label><input id="toggle-markers" type="checkbox" checked> Ownership locations</label><label class="colour-by">Colour markers by<select id="colour-by"><option value="type">Use of place</option><option value="country">Country connection</option></select></label><div class="legend-title" id="legend-heading">Location symbols</div><div id="legend-full"></div></div>
+ <div class="north" aria-hidden="true">N<span></span></div>
+ <div class="zoom-stack"><button id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button><button id="fit" aria-label="Fit matching locations" title="Fit matching locations"><svg><use href="#ico-fit"/></svg></button></div>
+ <div class="map-key"><span class="sample point"></span>Place <span class="sample area"></span>District <span class="sample cluster">3</span>Group</div>
+ </section>
+ <aside id="directory" class="directory" aria-label="Locations and ownership evidence"><div id="directory-content"></div></aside>
+</div>
+<section id="countries-view" class="other-view" hidden aria-label="Country connections"></section>
+<section id="register-view" class="other-view" hidden aria-label="Ownership register"></section>
+<section id="sources-view" class="other-view" hidden aria-label="Sources and methodology"></section>
+</main>
+<footer><div class="footer-name"><span class="navy-line"></span>Plymouth Dockyards</div><span>Public-record waterfront atlas</span><a href="https://github.com/Marslauncher/Plymouth_Dockyards" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></footer>
+<p id="announce" class="assist" aria-live="polite"></p><div class="toast" id="toast" role="status" hidden></div>
+</body></html>

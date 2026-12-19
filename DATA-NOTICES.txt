@@ -1,0 +1,43 @@
+Plymouth Dockyards · attribution and use
+
+Cartographic backdrop
+Contains Ordnance Survey data © Crown copyright and database right 2026.
+Source: OS VectorMap District, SX shapefile extract, supplied through OS OpenData.
+https://www.ordnancesurvey.co.uk/products/os-vectormap-district
+https://api.os.uk/downloads/v1/products/VectorMapDistrict/downloads?area=SX
+The extract is clipped, simplified, reprojected and restyled for this atlas.
+Open Government Licence v3.0
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Location references
+Plymouth City Council, Council Land and Property List, 18 September 2026.
+https://www.plymouth.gov.uk/council-land-and-property
+Historic England, National Heritage List for England, and the UK Planning Data service.
+https://historicengland.org.uk/listing/the-list/
+https://www.planning.data.gov.uk/
+Postcode references are supplied by postcodes.io using UK postcode data.
+Contains OS data © Crown copyright and database right 2026.
+Contains Royal Mail data © Royal Mail copyright and database right 2026.
+Source: Office for National Statistics licensed under the Open Government Licence v3.0.
+https://postcodes.io/
+The individual location entries identify additional operator-published positions,
+planning documents and site-location sources. Place-name labels on the map
+are offset for legibility. All ownership geometries are reference points.
+
+Ownership evidence
+The original ownership register is included as received. Its links lead to
+external public records and publishers' material, each subject to its own terms.
+A point may represent more than one ownership interest. Equity percentages
+relate to the identified company or fund. The area covered by a legal title
+requires its register and plan. This atlas is a dated research edition.
+
+Software
+Leaflet 1.9.4 is distributed under the BSD 2-Clause licence.
+See assets/vendor/leaflet/LICENSE.txt for the full notice.
+https://leafletjs.com/
+
+Typography
+Newsreader and DM Sans are bundled locally under the SIL Open Font License 1.1.
+The licence and copyright notices are in assets/vendor/fonts/. The Latin variable-font files are distributed through Fontsource.
+https://fontsource.org/fonts/newsreader
+https://fontsource.org/fonts/dm-sans
