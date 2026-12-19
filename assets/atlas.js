@@ -9,8 +9,8 @@
   const areas = [...new Set(A.features.map(f => props(f).area))];
   const countries = [...new Set(A.records.flatMap(r => Object.keys(r.interests)))].sort();
   const palette = {'Ports & wharves':'port','Marinas & boatyards':'marina','Historic estate':'heritage','Workshops & offices':'works','District':'district'};
-  const codes = {'United Kingdom':'GB','United States':'US',Canada:'CA',Singapore:'SG',Kuwait:'KW',Australia:'AU',Belgium:'BE',France:'FR',Netherlands:'NL',Jersey:'JE','Pooled funds':'—'};
-  const countryColour = {'United Kingdom':'#3d7c88','United States':'#c96d48',Canada:'#ac4d69',Singapore:'#8877b1',Kuwait:'#a28235',Australia:'#438f77',Belgium:'#be8c56',France:'#607ead',Netherlands:'#d47f45',Jersey:'#678450','Pooled funds':'#80838b'};
+  const codes = {'United Kingdom':'GB','United States':'US',Canada:'CA',Singapore:'SG',Kuwait:'KW',Australia:'AU',Belgium:'BE',France:'FR',Netherlands:'NL',Jersey:'JE',Guernsey:'GG','Pooled funds':'—'};
+  const countryColour = {'United Kingdom':'#3d7c88','United States':'#c96d48',Canada:'#ac4d69',Singapore:'#8877b1',Kuwait:'#a28235',Australia:'#438f77',Belgium:'#be8c56',France:'#607ead',Netherlands:'#d47f45',Jersey:'#678450',Guernsey:'#a66b30','Pooled funds':'#80838b'};
   const isCountryColour=()=>$('colour-by').value==='country';
   const titles = {
     atlas:['Waterfront ownership','Explore the properties, companies and countries behind Plymouth’s waterfront.'],
@@ -128,9 +128,11 @@
     const placed=seen.map(({pt,width})=>[pt.x-width/2,pt.y-10,pt.x+width/2,pt.y+10]);
     const intersects=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
     for(const {f,pt} of local){
-      if(f.id!==state.place&&local.some(g=>g.f.id!==f.id&&g.pt.distanceTo(pt)<34))continue;
+      if(f.id!==state.place&&local.some(g=>g.f.id!==f.id&&g.pt.distanceTo(pt)<(flagsMode()?46:34)))continue;
       const text=props(f).name, width=Math.min(233,text.length*6.6+10);
-      for(const [dx,dy] of [[14,-9],[-width-14,-9],[-width/2,15],[-width/2,-32]]){
+      const gap=flagsMode()?31:14;
+      const offsets=flagsMode()?[[-width/2,-37],[gap,-9],[-width-gap,-9]]:[[gap,-9],[-width-gap,-9],[-width/2,15],[-width/2,-32]];
+      for(const [dx,dy] of offsets){
         const r=[pt.x+dx,pt.y+dy,pt.x+dx+width,pt.y+dy+18];
         if(r[0]<5||r[1]<48||r[2]>size.x-6||r[3]>size.y-36||placed.some(x=>intersects(x,r)))continue;
         if(local.some(g=>g.f.id!==f.id&&intersects(r,[g.pt.x-10,g.pt.y-12,g.pt.x+10,g.pt.y+10])))continue;
@@ -159,7 +161,97 @@
     }}
     chip.hidden=!f;if(f){chip.innerHTML=icon('pin')+'<span>'+esc(props(f).name)+'</span><b>Details ↓</b>';chip.setAttribute('aria-label','View details for '+props(f).name)}
   }
+  const flagsMode=()=>$('colour-by').value==='ownership';
+  function flag(country){
+    const code=codes[country];
+    if(!code || code==='—'){
+      const pooled=country==='Pooled funds';
+      return '<span aria-hidden="true" class="flag-face neutral '+(pooled?'pooled':'')+'">'+(pooled?'≋':'?')+'</span>';
+    }
+    return '<img class="flag-face" width="24" height="24" alt="" draggable="false" src="assets/vendor/circle-flags/'+code.toLowerCase()+'.svg">';
+  }
+  const pct=bps=>Number((bps/100).toFixed(2))+'%';
+  const shareDate=value=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
+  const shareRoles={'Property rights':'Property holder','Investment':'Investor','Group structure':'Group parent'};
+  const rolePriority=['Property holder','Business owner','Investor','Group parent'];
+  function ownershipFor(features){
+    const ids=new Set(features.flatMap(f=>matches.get(f.id)||[])), links=new Map(), profileIDs=new Set();
+    const required=shareRoles[state.interest];
+    for(const id of ids){
+      const r=byID.get(id);
+      for(const [country,kinds] of Object.entries(r.ownership_links)){
+        const applicable=required?kinds.filter(k=>k===required):kinds;
+        if(!applicable.length)continue;
+        if(!links.has(country))links.set(country,new Set());
+        applicable.forEach(k=>links.get(country).add(k));
+      }
+      for(const key of r.share_profiles||[])profileIDs.add(key);
+    }
+    const profiles=[...profileIDs].map(key=>A.shareProfiles[key]);
+    const rolesRank=c=>Math.min(...[...links.get(c)].map(k=>rolePriority.indexOf(k)));
+    const shareRank=c=>Math.max(0,...profiles.flatMap(p=>p.portions.filter(part=>part.country===c).map(part=>part.bps)));
+    const ordered=[...links.keys()].sort((a,b)=>rolesRank(a)-rolesRank(b)||shareRank(b)-shareRank(a)||a.localeCompare(b));
+    const sourceRows=[...ids].map(id=>byID.get(id));
+    let unknown='Owner country unverified';
+    if(sourceRows.length && sourceRows.every(r=>r.id==='abps-06'))unknown='Proposed investment only';
+    else if(sourceRows.length && sourceRows.every(r=>r.id==='dev-02'))unknown='Voting disclosures only';
+    else if(sourceRows.length && sourceRows.every(r=>Object.values(r.interests).flat().every(v=>v==='Operation or occupation'||v==='Group structure')))unknown='Operator or occupier recorded';
+    return {links,ordered,profiles,unknown};
+  }
+  function shareBreakdown(profile){
+    const bar=profile.portions.map(part=>'<i style="flex:'+part.bps+';background:'+(countryColour[part.country]||'var(--faint)')+'"></i>').join('');
+    const lines=profile.portions.map(part=>{
+      const holders=part.holders.map(h=>esc(h.name)+(part.holders.length>1?' '+pct(h.bps):'')).join(' · ');
+      return '<li class="holding-row">'+flag(part.country)+'<div><b>'+esc(part.label)+'</b><small>'+ (holders || 'Balance of published table')+'</small></div><strong>'+pct(part.bps)+'</strong></li>';
+    }).join('');
+    return '<section class="holding-card"><h4>'+esc(profile.entity)+'</h4><p class="holding-basis">'+esc(profile.basis)+' · '+shareDate(profile.date)+'</p><div class="holding-bar" aria-hidden="true">'+bar+'</div><ul>'+lines+'</ul><p class="holding-note">'+esc(profile.note)+'</p>'+sourceLinks(profile.sources)+'</section>';
+  }
+  function ownerPanel(owner){
+    const parties=owner.ordered.map(c=>'<li>'+flag(c)+'<b>'+esc(c)+'</b><span>'+esc([...owner.links.get(c)].join(' · '))+'</span></li>').join('');
+    const info=parties?'<ul class="owner-list">'+parties+'</ul>':'<p class="holding-note">'+esc(owner.unknown)+'.</p>';
+    return '<section class="owner-summary"><h3>Ownership by country</h3>'+info+
+      (owner.profiles.length?owner.profiles.map(shareBreakdown).join(''):'<p class="holding-note">'+(parties?'The register gives no percentage for these ownership interests.':'See the matching records below for the documented role.')+'</p>')+'</section>';
+  }
+  function flagStack(names,extraKey,limit){
+    const ordered=names.filter(c=>c!=='Pooled funds');
+    if(names.includes('Pooled funds'))ordered.push('Pooled funds');
+    if(extraKey&&ordered.includes(extraKey)){
+      ordered.splice(ordered.indexOf(extraKey),1);ordered.unshift(extraKey);
+    }
+    const visible=ordered.slice(0,limit);
+    const extra=ordered.length-visible.length;
+    return '<span class="flag-stack">'+(visible.length?visible.map(flag).join(''):flag(ordered[0]||null))+
+      (extra>0&&visible.length?'<span class="flag-overflow">+'+extra+'</span>':'')+'</span>';
+  }
+  function shareCardOnMap(profile){
+    const rows=profile.portions.map(part=>'<span class="map-share-line">'+flag(part.country)+'<b>'+esc(codes[part.country]==='—'?'Fund':codes[part.country]||'Other')+'</b><strong>'+pct(part.bps)+'</strong></span>').join('');
+    return '<span class="map-share-card" aria-hidden="true"><span class="map-share-title">'+esc(profile.markerLabel)+'</span><span class="map-share-grid">'+rows+'</span></span>';
+  }
+  function flagMarker(group,owner,at){
+    const count=group.features.length, single=count===1, f=group.features[0];
+    const profile=single && owner.profiles.length===1 && (!state.interest||state.interest==='Investment')?owner.profiles[0]:null;
+    const amount=profile && (state.country?profile.portions.find(p=>p.country===state.country):profile.portions[0]);
+    const stack=flagStack(owner.ordered,state.country,single?Infinity:3);
+    const point=map.latLngToContainerPoint(at),size=map.getSize();
+    const side=(point.x<100?' align-left':point.x>size.x-100?' align-right':'')+(point.y>size.y-121?' above':'');
+    const kind=single?(props(f).precision==='District'?'district':'place'):'group';
+    const badge=amount?'<span class="flag-share-tag">'+esc(codes[amount.country]==='—'?'Fund':codes[amount.country])+' '+pct(amount.bps)+'<small>'+esc(profile.markerLabel)+'</small></span>':'';
+    const detail=profile && group.selected?shareCardOnMap(profile):badge;
+    return '<span class="flag-marker '+kind+side+(owner.ordered.length?'':' unknown')+'">'+stack+
+      (single?'':'<span class="flag-count">'+count+'</span>')+detail+'</span>';
+  }
+  function flagTooltip(name,owner,single){
+    const lines=owner.ordered.map(c=>'<span class="tip-line">'+flag(c)+'<b>'+esc(c)+'</b><span>'+esc([...owner.links.get(c)].join(' · '))+'</span></span>').join('');
+    const quantified=single?owner.profiles.map(p=>'<span class="tip-facts"><b>'+esc(p.entity)+'</b> · '+esc(p.basis)+' · '+shareDate(p.date)+'<br>'+p.portions.map(b=>esc(b.label)+' '+pct(b.bps)).join(' · ')+'</span>').join(''):'';
+    return '<span class="flag-tip"><strong>'+esc(name)+'</strong>'+(lines||'<span>'+esc(owner.unknown)+'</span>')+quantified+'</span>';
+  }
+  function flagAccessibleName(name,owner,single){
+    const parties=owner.ordered.map(c=>c+' ('+[...owner.links.get(c)].join(', ')+')').join(', ');
+    const shares=single?owner.profiles.map(p=>p.entity+', '+p.basis+', '+shareDate(p.date)+': '+p.portions.map(b=>b.label+' '+pct(b.bps)).join(', ')).join('. '):'';
+    return [name,parties||owner.unknown,shares].filter(Boolean).join('. ');
+  }
   function localCountries(fs){
+    if(!fs.length)return [];
     if(state.country)return [state.country];
     const present=new Set(fs.flatMap(f=>(matches.get(f.id)||[]).flatMap(id=>Object.entries(byID.get(id).interests).filter(([,roles])=>!state.interest||roles.includes(state.interest)).map(([c])=>c))));
     return countries.filter(c=>present.has(c));
@@ -169,6 +261,14 @@
     return 'conic-gradient('+cs.map((c,i)=>countryColour[c]+' '+(100*i/cs.length)+'% '+(100*(i+1)/cs.length)+'%').join(',')+')';
   }
   function drawLegend(){
+    const defaultKey='<span class="sample point"></span>Place <span class="sample area"></span>District <span class="sample cluster">3</span>Group';
+    if(flagsMode()){
+      $('map-key').innerHTML=flag('United Kingdom')+' Ownership <span class="sample area"></span>District <span class="sample cluster">3</span>Locations';
+      $('legend-heading').textContent='Reading the flags';
+      $('legend-full').innerHTML='<p class="legend-note">Flags identify property or business holders, parents and investors in the matching records. Hover or tap for names and roles.</p><div class="legend-explain">'+flag('United Kingdom')+'<span>Recorded ownership country</span>'+flag(null)+'<span>Ownership unverified for this match</span><span class="sample area"></span><span>District reference</span><span class="sample cluster">3</span><span>Number of grouped locations</span></div><p class="legend-note">A percentage refers to the named company and share class. Select the marker for the dated breakdown.</p>';
+      return;
+    }
+    $('map-key').innerHTML=defaultKey;
     const byCountry=isCountryColour();
     $('legend-heading').textContent=byCountry?'Countries in this view':'Location symbols';
     if(byCountry){
@@ -183,10 +283,11 @@
     if(!$('toggle-markers').checked)return;
     const ordered=[...matches.keys()].map(k=>byPlace.get(k)).sort((a,b)=>a.id.localeCompare(b.id));
     const groups=[];
+    const separation=flagsMode()?(mobile()?48:46):(mobile()?34:33);
     for(const f of ordered){
       const p=map.project(xy(f)),selected=state.place===f.id;
       let best=null;
-      if(!selected)for(const g of groups){if(!g.selected&&p.distanceTo(g.anchor)<(mobile()?34:33)){best=g;break}}
+      if(!selected)for(const g of groups){if(!g.selected&&p.distanceTo(g.anchor)<separation){best=g;break}}
       if(best)best.features.push(f);else groups.push({features:[f],anchor:p,selected});
     }
     for(const g of groups){
@@ -194,14 +295,21 @@
       const at=one?xy(f):L.latLngBounds(fs.map(xy)).getCenter();
       const className='place-icon'+(g.selected?' chosen':'')+(v.precision==='Approximate'?' approx':'');
       let html=one?'<span class="'+(district?'district-shape':'place-shape')+'" style="--tone:var(--'+palette[v.kind]+')"></span>':'<span class="cluster-shape">'+fs.length+'</span>';
-      if(isCountryColour()){
+      const owner=flagsMode()?ownershipFor(fs):null;
+      if(owner){
+        html=flagMarker(g,owner,at);
+      }else if(isCountryColour()){
         const cs=localCountries(fs), bg=countryGradient(cs);
         html='<span class="country-symbol '+(one?(district?'is-district':'is-place'):'is-group')+'" style="--gradient:'+bg+'"><b>'+(one?'':fs.length)+'</b></span>';
       }
       const label=one?v.name:plural(fs.length,'location')+' · zoom or open group';
-      const mark=L.marker(at,{title:label,keyboard:true,alt:label,riseOnHover:true,zIndexOffset:g.selected?900:one?50:100,icon:L.divIcon({className,html,iconSize:[34,34],iconAnchor:[17,17]})}).addTo(markers);
-      mark.getElement().setAttribute('aria-label',label);
-      mark.bindTooltip(one?v.name:plural(fs.length,'location'),{direction:'top',offset:[0,-12],opacity:1});
+      const accessible=owner?flagAccessibleName(label,owner,one):label;
+      const dimension=owner?44:34;
+      const mark=L.marker(at,{keyboard:true,alt:accessible,riseOnHover:true,zIndexOffset:g.selected?900:one?50:100,icon:L.divIcon({className,html,iconSize:[dimension,dimension],iconAnchor:[dimension/2,dimension/2]})}).addTo(markers);
+      mark.getElement().setAttribute('aria-label',accessible);
+      if(one)mark.getElement().dataset.placeId=f.id;
+      const tooltip=owner?flagTooltip(one?v.name:plural(fs.length,'location'),owner,one):esc(one?v.name:plural(fs.length,'location'));
+      mark.bindTooltip(tooltip,{direction:owner?'auto':'top',offset:owner?[6,0]:[0,-12],opacity:1,className:owner?'ownership-tooltip':''});
       mark.on('click',()=>{
         if(one){selectPlace(f.id,'',false);return}
         if(map.getZoom()>=18.4){clusterList=fs.map(z=>z.id);state.place=state.record='';writeUrl();renderSidebar();if(mobile())$('directory').scrollIntoView({block:'start'});return}
@@ -218,7 +326,7 @@
   $('toggle-roads').onchange=()=>{for(const k of ['street','minor','main']){$('toggle-roads').checked?layers[k].addTo(map):map.removeLayer(layers[k])}if(map.hasLayer(layers.building))layers.building.bringToFront()};
   $('toggle-markers').onchange=()=>{drawNames();drawMarks()};
   $('layers-open').onclick=()=>setPopup('layers-open','layer-menu',$('layer-menu').hidden);
-  $('colour-by').onchange=()=>{drawLegend();drawMarks()};
+  $('colour-by').onchange=()=>{drawLegend();drawNames();drawMarks()};
   function setExpanded(on){
     expanded=on;$('map-panel').classList.toggle('expanded',on);$('expand').setAttribute('aria-pressed',String(on));
     $('expand').setAttribute('aria-label',on?'Restore map size':'Expand map');$('expand').title=on?'Restore map size':'Expand map';
@@ -248,9 +356,10 @@
   }
   function detailView(f){
     const p=props(f),rows=matches.get(f.id)||[];
+    const owner=ownershipFor([f]);
     const other=[...new Set(rows.flatMap(id=>byID.get(id).places).filter(id=>id!==f.id))];
     return '<div class="detail-head"><div class="detail-tools"><button data-action="back">'+icon('back')+'All matching places</button><button data-action="copy">'+icon('link')+'Copy link</button></div><div class="overline">'+esc(p.area)+'</div><h2 tabindex="-1">'+esc(p.name)+'</h2><div class="detail-summary"><span class="dot" style="--tone:var(--'+palette[p.kind]+')"></span>'+esc(p.kind)+' · '+esc(p.precision)+'</div></div>'+
-      '<div class="scroller detail-body"><strong>Location evidence</strong><p class="method">'+esc(p.method)+'</p>'+sourceLinks(p.sources)+
+      '<div class="scroller detail-body">'+ownerPanel(owner)+'<strong>Location evidence</strong><p class="method">'+esc(p.method)+'</p>'+sourceLinks(p.sources)+
       '<h3 class="subhead">'+plural(rows.length,'matching ownership record')+'</h3>'+rows.map((rid,i)=>recordCard(byID.get(rid),state.record?rid===state.record:i===0)).join('')+
       (other.length?'<h3 class="subhead">Other places in these records</h3><div class="quick-areas">'+other.map(id=>'<button data-related="'+esc(id)+'">'+esc(props(byPlace.get(id)).name)+'</button>').join('')+'</div>':'')+'</div>';
   }
@@ -266,7 +375,7 @@
   }
   function countriesView(){
     const ranking=countries.map(c=>{const rs=A.records.filter(r=>r.interests[c]);return {c,rs,n:new Set(rs.flatMap(r=>r.places)).size,roles:[...new Set(rs.flatMap(r=>r.interests[c]))]}}).sort((a,b)=>b.n-a.n||a.c.localeCompare(b.c));
-    $('countries-view').innerHTML='<div class="other-header"><div><h2>Waterfront links by country</h2><p class="hint">Each bar counts distinct map locations. Several countries can be linked to the same place. Jersey is shown separately, alongside the pooled-fund category.</p></div></div><div class="country-grid">'+ranking.map(({c,rs,n,roles})=>'<button class="country-card" data-country="'+esc(c)+'"><span class="country-ident"><span class="country-code">'+esc(codes[c])+'</span><span aria-hidden="true">↗</span></span><h2>'+esc(c)+'</h2><div class="bar"><i style="--percent:'+(100*n/ranking[0].n)+'%"></i></div><p><b>'+plural(n,'location')+'</b> · '+plural(rs.length,'record')+'</p><p>'+esc(roles.join(' · '))+'</p></button>').join('')+'</div>';
+    $('countries-view').innerHTML='<div class="other-header"><div><h2>Waterfront links by country</h2><p class="hint">Each bar counts distinct map locations. Several countries can be linked to the same place. Jersey, Guernsey and pooled funds have separate entries.</p></div></div><div class="country-grid">'+ranking.map(({c,rs,n,roles})=>'<button class="country-card" data-country="'+esc(c)+'"><span class="country-ident">'+flag(c)+'<span aria-hidden="true">↗</span></span><h2>'+esc(c)+'</h2><div class="bar"><i style="--percent:'+(100*n/ranking[0].n)+'%"></i></div><p><b>'+plural(n,'location')+'</b> · '+plural(rs.length,'record')+'</p><p>'+esc(roles.join(' · '))+'</p></button>').join('')+'</div>';
   }
   function registerView(){
     const rows=A.records.filter(r=>uniqueRows().has(r.id));
@@ -276,12 +385,12 @@
         rows.map(r=>'<tr><td><details><summary class="table-title">'+esc(r.name)+'</summary><p>'+esc(r.evidence)+'</p>'+sourceLinks(r.sources)+'</details><p>'+esc(r.title)+'</p></td><td>'+esc(r.holder)+'</td><td>'+esc(r.description)+'</td><td><div class="table-links">'+links(r)+'</div></td></tr>').join('')+
         '</tbody></table></div></div>':'<div class="empty"><h3>No matching records</h3><p>Try a broader search or clear the filters.</p><button data-action="clear" class="small-btn">Clear filters</button></div>');
   }
-  const downloads=[['data/Plymouth_Dockyards.kml','Google Earth · KML'],['data/places.geojson','GIS · GeoJSON'],['data/ownership.csv','Register · CSV'],['data/ownership.json','Register · JSON']];
+  const downloads=[['data/Plymouth_Dockyards.kmz','Offline Google Earth · KMZ'],['data/Plymouth_Dockyards.kml','Google Earth · KML'],['data/places.geojson','GIS · GeoJSON'],['data/ownership.csv','Register · CSV'],['data/ownership.json','Register · JSON'],['data/share-disclosures.json','Company shares · JSON']];
   function sourcesView(){
     const ref=(title,url,note)=>'<div class="source-item"><a target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+' ↗</a><p>'+note+'</p></div>';
     $('sources-view').innerHTML='<div class="document-grid"><article class="document"><div class="doc-section"><h2>Reading the atlas</h2><p>The map links '+A.records.length+' public-record entries to '+A.features.length+' geographic reference points. One entry can cover several buildings, and several companies can share a site. A point does not measure acreage or establish a legal boundary.</p><h3>Location precision</h3><ul><li><b>Building.</b> A published building reference from a council, planning or heritage record.</li><li><b>Site.</b> An estate, terrace, basin or published marina arrival point.</li><li><b>Approximate.</b> An address, postcode, planning figure or nearby reference that places the site broadly.</li><li><b>District.</b> A shared neighbourhood label for naval and mixed-use estates, selected commercial infrastructure or associated companies.</li></ul>'+
-      '<h3>Country and interest</h3><p>A country can identify a property holder, a parent, an investor or an occupier. Select both a country and an interest to find records where that country has that role. A proposed investment appears separately from completed holdings. Countries can overlap at the same location.</p></div>'+
-      '<div class="doc-section"><h2>Use the data</h2><p>Import the KML into Google Earth or My Maps. QGIS accepts the GeoJSON directly. Both overlays use WGS 84 points and carry precision and register identifiers.</p><div class="actions">'+downloads.map(([url,label])=>'<a download class="action-link" href="'+url+'">'+icon('download')+esc(label)+'</a>').join('')+'</div></div></article>'+
+      '<h3>Country and interest</h3><p>The default flags identify recorded property and business holders, parents and investors. The all-connections layer also includes occupiers and proposed investors. A question mark indicates that the matching records do not identify an owner country. Corporate share percentages carry the company name, share class and reporting date. Select both a country and an interest to find records where that country has that role. A proposed investment appears separately from completed holdings. Countries can overlap at the same location.</p></div>'+
+      '<div class="doc-section"><h2>Use the data</h2><p>Open the KMZ in Google Earth for a copy with bundled flag icons, or import the KML into Google Earth or My Maps. QGIS accepts the GeoJSON directly. Both overlays use WGS 84 points and carry precision and register identifiers.</p><div class="actions">'+downloads.map(([url,label])=>'<a download class="action-link" href="'+url+'">'+icon('download')+esc(label)+'</a>').join('')+'</div></div></article>'+
       '<article class="document"><h2>Source material</h2>'+ref('Original ownership report','Plymouth_Dockyard_Ownership.html','19 December 2026 edition. It includes the original qualifications, company filings and ownership links.')+
       ref('Plymouth City Council','https://www.plymouth.gov.uk/council-land-and-property','Council land and property register, 18 September 2026. Asset references locate public buildings and estates.')+
       ref('Historic England','https://historicengland.org.uk/listing/the-list/','National Heritage List references locate the heritage buildings at Royal William Yard and the Stonehouse waterfront.')+

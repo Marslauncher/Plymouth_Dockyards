@@ -31,6 +31,12 @@ A point may represent more than one ownership interest. Equity percentages
 relate to the identified company or fund. The area covered by a legal title
 requires its register and plan. This atlas is a dated research edition.
 
+Flag illustrations
+Circle Flags © HatScripts is distributed under the MIT licence.
+https://github.com/HatScripts/circle-flags/tree/0f94d537e974943ed747e05f9f2c97b4320f85b4
+The circular SVGs and full licence are bundled in assets/vendor/circle-flags/.
+The Google Earth PNG symbols combine these flags with our labels and frames.
+
 Software
 Leaflet 1.9.4 is distributed under the BSD 2-Clause licence.
 See assets/vendor/leaflet/LICENSE.txt for the full notice.

@@ -35,6 +35,11 @@
         "url": "https://assets.publishing.service.gov.uk/media/555de3c840f0b669c40000d1/Babcock.pdf"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "devonport"
     ]
@@ -77,6 +82,7 @@
         "url": "https://www.artisanpartners.com/sustainability/sustainability-at-artisan-partners.html"
       }
     ],
+    "ownership_links": {},
     "places": [
       "devonport"
     ]
@@ -101,6 +107,11 @@
         "url": "https://www.onr.org.uk/our-work/what-we-regulate/defence/defence-sites/devoport-royal-dockyard"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "devonport"
     ]
@@ -128,6 +139,11 @@
         "url": "https://www.onr.org.uk/our-work/what-we-regulate/defence/defence-sites/devoport-royal-dockyard"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "devonport"
     ]
@@ -159,6 +175,11 @@
         "url": "https://www.southhams.gov.uk/sites/default/files/2023-12/CD-A-01%20Joint%20Local%20Plan.pdf#page=115"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "devonport"
     ]
@@ -208,6 +229,17 @@
         "url": "https://historicengland.org.uk/images-books/publications/twentieth-century-naval-dockyards-devonport-portsmouth-characterisation-report/part2-twentieth-century-naval-dockyards-devonport-portsmouth-characterisation/#page=27"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ],
+      "United States": [
+        "Investor"
+      ],
+      "Belgium": [
+        "Investor"
+      ]
+    },
     "places": [
       "devonport"
     ]
@@ -239,6 +271,11 @@
         "url": "https://www.investplymouth.co.uk/oceansgate"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "endeavour"
     ]
@@ -270,6 +307,11 @@
         "url": "https://www.investplymouth.co.uk/oceansgate"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "endurance-east",
       "endurance-west"
@@ -302,6 +344,11 @@
         "url": "https://pasdfreeport.com/wp-content/uploads/2023/08/Plymouth-and-South-Devon-Freeport-public-facing-Full-Business-Case-final-version.pdf#page=66"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "nesbitt"
     ]
@@ -333,6 +380,11 @@
         "url": "https://www.plymouth.gov.uk/news/phase-2-oceansgate-now-fully-let"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "discovery-east",
       "discovery-mid",
@@ -366,6 +418,7 @@
         "url": "https://www.royalnavymuseums.org.uk/news/statement-regarding-national-museum-royal-navy-and-devonport"
       }
     ],
+    "ownership_links": {},
     "places": [
       "devonport"
     ]
@@ -393,6 +446,7 @@
         "url": "https://www.investplymouth.co.uk/oceansgate"
       }
     ],
+    "ownership_links": {},
     "places": [
       "devonport"
     ]
@@ -438,8 +492,35 @@
       {
         "label": "Harbour commissioners · ports",
         "url": "https://plymouthport.org.uk/commercial/port-facilities/"
+      },
+      {
+        "label": "CPP / OMERS / IFM · proposed transaction",
+        "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ],
+      "Jersey": [
+        "Group parent"
+      ],
+      "Canada": [
+        "Investor"
+      ],
+      "Singapore": [
+        "Investor"
+      ],
+      "Kuwait": [
+        "Investor"
+      ],
+      "Pooled funds": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -450,14 +531,18 @@
     "name": "Sutton Harbour, Sutton Harbour Marina and Fish Quay",
     "title": "Estate ownership",
     "holder": "Sutton Harbour Company, within Sutton Harbour Group Limited",
-    "description": "United Kingdom · companies. Canada · controlling-family and investor links.",
-    "evidence": "FB Investors LLP held 75.38% on 10 September 2026. It is controlled by the Beinhaker family. Its members include UK entities and Canada’s 1895 Management Holdings ULC. The group became a private limited company in October 2026. Baylys Wharf appears in a company property schedule as DN306997. Individual units may carry separate leases.",
+    "description": "United Kingdom · companies. Canada · controlling-family and investor links. Guernsey · registered fund investor.",
+    "evidence": "FB Investors LLP held 75.38% on 10 September 2026. It is controlled by the Beinhaker family. Its members include UK entities and Canada’s 1895 Management Holdings ULC. The group became a private limited company in October 2026. Baylys Wharf appears in a company property schedule as DN306997. Individual units may carry separate leases. UK-registered FB Investors LLP held 75.38% and Rotolok (Holdings) Limited held 5.18%. Guernsey-incorporated Crystal Amber Fund Limited held 9.78%. These figures describe the group’s published shareholder register on 10 September 2026.",
     "interests": {
       "United Kingdom": [
         "Property rights",
-        "Operation or occupation"
+        "Operation or occupation",
+        "Investment"
       ],
       "Canada": [
+        "Investment"
+      ],
+      "Guernsey": [
         "Investment"
       ]
     },
@@ -481,8 +566,35 @@
       {
         "label": "Sutton Harbour · Fishmarket title",
         "url": "https://suttonharbourgroup.com/uploads/files/Amendment-and-Restatement-Agreement-min.pdf#page=135"
+      },
+      {
+        "label": "FB Investors · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/OC419889"
+      },
+      {
+        "label": "Rotolok · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/01178138"
+      },
+      {
+        "label": "Crystal Amber · Guernsey incorporation",
+        "url": "https://www.crystalamber.com/about/fund"
       }
     ],
+    "share_profiles": [
+      "sutton-ordinary"
+    ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder",
+        "Investor"
+      ],
+      "Canada": [
+        "Investor"
+      ],
+      "Guernsey": [
+        "Investor"
+      ]
+    },
     "places": [
       "sutton",
       "fish-quay"
@@ -511,6 +623,11 @@
         "url": "https://suttonharbourgroup.com/wp-content/uploads/2025/10/SHG-ANNUAL-REPORT-2025.pdf#page=4"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "fish-office"
     ]
@@ -521,14 +638,18 @@
     "name": "Sugar Quay / former East Quay Boatyard",
     "title": "Former boatyard",
     "holder": "Sutton Harbour Group",
-    "description": "United Kingdom · group. Canada · controlling-family and investor links.",
-    "evidence": "The 2025 group accounts record the former East Quay boatyard as development inventory. The company later announced an asset-disposal programme. A current parcel title would establish whether a subsequent conveyance has occurred.",
+    "description": "United Kingdom · group. Canada · controlling-family and investor links. Guernsey · registered fund investor.",
+    "evidence": "The 2025 group accounts record the former East Quay boatyard as development inventory. The company later announced an asset-disposal programme. A current parcel title would establish whether a subsequent conveyance has occurred. UK-registered FB Investors LLP held 75.38% and Rotolok (Holdings) Limited held 5.18%. Guernsey-incorporated Crystal Amber Fund Limited held 9.78%. These figures describe the group’s published shareholder register on 10 September 2026.",
     "interests": {
       "United Kingdom": [
         "Property rights",
-        "Development"
+        "Development",
+        "Investment"
       ],
       "Canada": [
+        "Investment"
+      ],
+      "Guernsey": [
         "Investment"
       ]
     },
@@ -544,8 +665,35 @@
       {
         "label": "Sutton Harbour · asset-disposal announcement",
         "url": "https://www.londonstockexchange.com/en/news/article/SUH/strategic-review-and-proposed-cancellation/17761643"
+      },
+      {
+        "label": "FB Investors · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/OC419889"
+      },
+      {
+        "label": "Rotolok · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/01178138"
+      },
+      {
+        "label": "Crystal Amber · Guernsey incorporation",
+        "url": "https://www.crystalamber.com/about/fund"
       }
     ],
+    "share_profiles": [
+      "sutton-ordinary"
+    ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder",
+        "Investor"
+      ],
+      "Canada": [
+        "Investor"
+      ],
+      "Guernsey": [
+        "Investor"
+      ]
+    },
     "places": [
       "sugar"
     ]
@@ -578,6 +726,11 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/15712788/filing-history/MzUxMDQ1NTg5OWFkaXF6a2N4/document#page=31"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "victoria"
     ]
@@ -610,6 +763,11 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/15712788/filing-history/MzUxMDQ1NTg5OWFkaXF6a2N4/document#page=31"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "corporation"
     ]
@@ -641,6 +799,11 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/00165445/filing-history/MzM1MjI5NzMwOGFkaXF6a2N4/document#page=20"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "cattedown"
     ]
@@ -687,6 +850,17 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/06615825/filing-history/MzQ4MjQ4Mzg2OWFkaXF6a2N4/document#page=23"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ],
+      "United States": [
+        "Group parent"
+      ],
+      "Singapore": [
+        "Group parent"
+      ]
+    },
     "places": [
       "cattedown"
     ]
@@ -722,6 +896,11 @@
         "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "turnchapel"
     ]
@@ -756,6 +935,14 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/05874602/filing-history/MzU0ODU0Mjc4MmFkaXF6a2N4/document#page=43"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ],
+      "United States": [
+        "Group parent"
+      ]
+    },
     "places": [
       "oreston"
     ]
@@ -791,6 +978,11 @@
         "url": "https://rig-uk.com/contact-us/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "pomphlett-jetty"
     ]
@@ -818,6 +1010,11 @@
         "url": "https://plymouthport.org.uk/commercial/port-facilities/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "barbican"
     ]
@@ -845,6 +1042,11 @@
         "url": "https://www.plymouth.gov.uk/council-land-and-property"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "boathouses"
     ]
@@ -872,6 +1074,14 @@
         "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "Canada": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -899,6 +1109,14 @@
         "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "Canada": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -926,6 +1144,14 @@
         "url": "https://www.gic.com.sg/who-we-are/faqs/"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "Singapore": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -949,6 +1175,14 @@
         "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "Kuwait": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -972,6 +1206,14 @@
         "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"
       }
     ],
+    "share_profiles": [
+      "abp-b"
+    ],
+    "ownership_links": {
+      "Pooled funds": [
+        "Investor"
+      ]
+    },
     "places": [
       "millbay"
     ]
@@ -998,6 +1240,7 @@
         "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"
       }
     ],
+    "ownership_links": {},
     "places": [
       "millbay"
     ]
@@ -1029,6 +1272,11 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/05716197/charges/B_GDC17xsPey8XHUJLsMPJIzRVw"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "royal-william"
     ]
@@ -1056,6 +1304,11 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/11704307/filing-history/MzQ4MTEwODI0MmFkaXF6a2N4/document#page=35"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "royal-william",
       "western-king"
@@ -1084,6 +1337,11 @@
         "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "melville"
     ]
@@ -1111,6 +1369,11 @@
         "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "factory"
     ]
@@ -1146,6 +1409,11 @@
         "url": "https://www.langtownandcountry.com/property/mills-bakery-royal-william-yard-plymouth/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "clarence",
       "brewhouse",
@@ -1189,6 +1457,17 @@
         "url": "https://www.cobepa.com/en/Contact"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ],
+      "United States": [
+        "Investor"
+      ],
+      "Belgium": [
+        "Investor"
+      ]
+    },
     "places": [
       "stonehouse-pool",
       "newport"
@@ -1221,6 +1500,11 @@
         "url": "https://www.yachthavens.com/news/rupert-wagstaff-appointed-to-yacht-havens-group-board-in-new-role"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Business owner"
+      ]
+    },
     "places": [
       "plymouth-haven",
       "haven-quay"
@@ -1232,14 +1516,18 @@
     "name": "King Point Marina, Millbay",
     "title": "Marina business and lease",
     "holder": "Sutton Harbour Group / Sutton Harbour Services Limited",
-    "description": "United Kingdom · group. Canada · controlling-family and investor links.",
-    "evidence": "The city identifies the group as marina owner/operator. The group disclosed that the marina was being prepared for sale. A 2023 filing identifies Princess Yachts as tenant of part of the inner basin through March 2028. A completed sale was not verified by the review date.",
+    "description": "United Kingdom · group. Canada · controlling-family and investor links. Guernsey · registered fund investor.",
+    "evidence": "The city identifies the group as marina owner/operator. The group disclosed that the marina was being prepared for sale. A 2023 filing identifies Princess Yachts as tenant of part of the inner basin through March 2028. A completed sale was not verified by the review date. UK-registered FB Investors LLP held 75.38% and Rotolok (Holdings) Limited held 5.18%. Guernsey-incorporated Crystal Amber Fund Limited held 9.78%. These figures describe the group’s published shareholder register on 10 September 2026.",
     "interests": {
       "United Kingdom": [
         "Property rights",
-        "Operation or occupation"
+        "Operation or occupation",
+        "Investment"
       ],
       "Canada": [
+        "Investment"
+      ],
+      "Guernsey": [
         "Investment"
       ]
     },
@@ -1259,8 +1547,35 @@
       {
         "label": "Sutton Harbour · shareholders and properties",
         "url": "https://suttonharbourgroup.com/investors/"
+      },
+      {
+        "label": "FB Investors · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/OC419889"
+      },
+      {
+        "label": "Rotolok · UK registration",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/01178138"
+      },
+      {
+        "label": "Crystal Amber · Guernsey incorporation",
+        "url": "https://www.crystalamber.com/about/fund"
       }
     ],
+    "share_profiles": [
+      "sutton-ordinary"
+    ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder",
+        "Investor"
+      ],
+      "Canada": [
+        "Investor"
+      ],
+      "Guernsey": [
+        "Investor"
+      ]
+    },
     "places": [
       "king-point"
     ]
@@ -1293,6 +1608,11 @@
         "url": "https://www.yattendongroup.co.uk/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "queen-anne"
     ]
@@ -1325,6 +1645,12 @@
         "url": "https://www.investplymouth.co.uk/sites/investplymouth/files/2025-04/Plymouth%20Ports%20Strategy%202025.pdf#page=12"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Business owner",
+        "Investor"
+      ]
+    },
     "places": [
       "mayflower"
     ]
@@ -1357,6 +1683,11 @@
         "url": "https://www.loopnet.co.uk/listing/richmond-walk-plymouth/41419699/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "blagdons"
     ]
@@ -1384,6 +1715,7 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/06213336"
       }
     ],
+    "ownership_links": {},
     "places": [
       "laira"
     ]
@@ -1415,6 +1747,11 @@
         "url": "https://plymouthmarinecentre.com/contact-plymouth-marine/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "pomphlett-quay"
     ]
@@ -1442,6 +1779,7 @@
         "url": "https://www.plymouth.gov.uk/sites/default/files/2026-09/Council-Land-Property-List-18-09-2026.xlsx"
       }
     ],
+    "ownership_links": {},
     "places": [
       "rwy-marina"
     ]
@@ -1469,6 +1807,7 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/02280646"
       }
     ],
+    "ownership_links": {},
     "places": [
       "marina-village"
     ]
@@ -1497,6 +1836,11 @@
         "url": "https://mount-batten-centre.com/about/charity-trust/"
       }
     ],
+    "ownership_links": {
+      "United Kingdom": [
+        "Property holder"
+      ]
+    },
     "places": [
       "mount-batten"
     ]
@@ -1531,6 +1875,7 @@
         "url": "https://find-and-update.company-information.service.gov.uk/company/05874602/filing-history/MzU0ODU0Mjc4MmFkaXF6a2N4/document#page=43"
       }
     ],
+    "ownership_links": {},
     "places": [
       "devonport"
     ]
@@ -1569,6 +1914,7 @@
         "url": "https://www.turnchapelwharf.com/news/turnchapel-wharf-the-story-so-far"
       }
     ],
+    "ownership_links": {},
     "places": [
       "turnchapel"
     ]
@@ -1596,6 +1942,7 @@
         "url": "https://www.investplymouth.co.uk/news/millbay-docks-opens-upgraded-brittany-ferries-terminal-after-major-investment"
       }
     ],
+    "ownership_links": {},
     "places": [
       "millbay"
     ]

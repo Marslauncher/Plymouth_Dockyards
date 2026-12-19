@@ -47,7 +47,20 @@
           "Investment",
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "United States": [
+            "Investor"
+          ],
+          "Belgium": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "be-gb-us"
       }
     },
     {
@@ -85,7 +98,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -119,7 +139,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -153,7 +180,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -187,7 +221,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -221,7 +262,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -255,7 +303,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -289,7 +344,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -345,7 +407,31 @@
           "Operation or occupation",
           "Property rights",
           "Proposed investment"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "Jersey": [
+            "Group parent"
+          ],
+          "Canada": [
+            "Investor"
+          ],
+          "Singapore": [
+            "Investor"
+          ],
+          "Kuwait": [
+            "Investor"
+          ],
+          "Pooled funds": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [
+          "abp-b"
+        ],
+        "ownership_icon": "abp-b"
       }
     },
     {
@@ -376,13 +462,30 @@
         ],
         "countries": [
           "Canada",
+          "Guernsey",
           "United Kingdom"
         ],
         "interest_types": [
           "Investment",
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder",
+            "Investor"
+          ],
+          "Canada": [
+            "Investor"
+          ],
+          "Guernsey": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [
+          "sutton-ordinary"
+        ],
+        "ownership_icon": "sutton-ordinary"
       }
     },
     {
@@ -417,13 +520,30 @@
         ],
         "countries": [
           "Canada",
+          "Guernsey",
           "United Kingdom"
         ],
         "interest_types": [
           "Investment",
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder",
+            "Investor"
+          ],
+          "Canada": [
+            "Investor"
+          ],
+          "Guernsey": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [
+          "sutton-ordinary"
+        ],
+        "ownership_icon": "sutton-ordinary"
       }
     },
     {
@@ -457,7 +577,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -488,13 +615,30 @@
         ],
         "countries": [
           "Canada",
+          "Guernsey",
           "United Kingdom"
         ],
         "interest_types": [
           "Development",
           "Investment",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder",
+            "Investor"
+          ],
+          "Canada": [
+            "Investor"
+          ],
+          "Guernsey": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [
+          "sutton-ordinary"
+        ],
+        "ownership_icon": "sutton-ordinary"
       }
     },
     {
@@ -533,7 +677,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -572,7 +723,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -615,7 +773,20 @@
           "Group structure",
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "United States": [
+            "Group parent"
+          ],
+          "Singapore": [
+            "Group parent"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb-sg-us"
       }
     },
     {
@@ -657,7 +828,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -697,7 +875,17 @@
         "interest_types": [
           "Group structure",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "United States": [
+            "Group parent"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb-us"
       }
     },
     {
@@ -731,7 +919,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -769,7 +964,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -803,7 +1005,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -842,7 +1051,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -876,7 +1092,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -910,7 +1133,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -948,7 +1178,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -982,7 +1219,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1016,7 +1260,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1050,7 +1301,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1087,7 +1345,20 @@
         "interest_types": [
           "Investment",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "United States": [
+            "Investor"
+          ],
+          "Belgium": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "be-gb-us"
       }
     },
     {
@@ -1128,7 +1399,20 @@
         "interest_types": [
           "Investment",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ],
+          "United States": [
+            "Investor"
+          ],
+          "Belgium": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "be-gb-us"
       }
     },
     {
@@ -1162,7 +1446,14 @@
         ],
         "interest_types": [
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Business owner"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1196,7 +1487,14 @@
         ],
         "interest_types": [
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Business owner"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1231,13 +1529,30 @@
         ],
         "countries": [
           "Canada",
+          "Guernsey",
           "United Kingdom"
         ],
         "interest_types": [
           "Investment",
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder",
+            "Investor"
+          ],
+          "Canada": [
+            "Investor"
+          ],
+          "Guernsey": [
+            "Investor"
+          ]
+        },
+        "share_profiles": [
+          "sutton-ordinary"
+        ],
+        "ownership_icon": "sutton-ordinary"
       }
     },
     {
@@ -1276,7 +1591,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1311,7 +1633,15 @@
         "interest_types": [
           "Investment",
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Business owner",
+            "Investor"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1350,7 +1680,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1388,7 +1725,10 @@
         ],
         "interest_types": [
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {},
+        "share_profiles": [],
+        "ownership_icon": "unverified"
       }
     },
     {
@@ -1426,7 +1766,14 @@
         ],
         "interest_types": [
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     },
     {
@@ -1464,7 +1811,10 @@
         ],
         "interest_types": [
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {},
+        "share_profiles": [],
+        "ownership_icon": "unverified"
       }
     },
     {
@@ -1498,7 +1848,10 @@
         ],
         "interest_types": [
           "Operation or occupation"
-        ]
+        ],
+        "ownership_links": {},
+        "share_profiles": [],
+        "ownership_icon": "unverified"
       }
     },
     {
@@ -1537,7 +1890,14 @@
         "interest_types": [
           "Operation or occupation",
           "Property rights"
-        ]
+        ],
+        "ownership_links": {
+          "United Kingdom": [
+            "Property holder"
+          ]
+        },
+        "share_profiles": [],
+        "ownership_icon": "gb"
       }
     }
   ]

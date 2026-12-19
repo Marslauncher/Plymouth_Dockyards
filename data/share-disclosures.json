@@ -1,0 +1,44 @@
+{
+  "abp-b": {
+    "entity": "ABP (Jersey) Limited",
+    "shortName": "ABP",
+    "basis": "B ordinary shares by investor country",
+    "markerLabel": "ABP B shares",
+    "date": "2025-12-31",
+    "issuerRecords": ["port-01"],
+    "stakeRecords": ["abps-01", "abps-02", "abps-03", "abps-04", "abps-05"],
+    "note": "The Canadian total combines CPP Investments and OMERS. The fund investors’ countries are undisclosed. The October 2026 IFM sale agreement was subject to approvals, with completion expected in the first half of 2027.",
+    "sources": [
+      {"label": "ABP 2025 accounts · note 16", "url": "https://www.abports.co.uk/media/ldvpwpr2/abph-2025-vfinal-fully-signed.pdf#page=34"},
+      {"label": "CPP / OMERS / IFM · proposed transaction", "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/"}
+    ],
+    "portions": [
+      {"country": "Canada", "label": "Canada", "bps": 6388, "holders": [{"name": "CPP Investments", "bps": 3388}, {"name": "OMERS", "bps": 3000}]},
+      {"country": "Singapore", "label": "Singapore", "bps": 2000, "holders": [{"name": "Cheyne Walk / GIC", "bps": 2000}]},
+      {"country": "Kuwait", "label": "Kuwait", "bps": 1000, "holders": [{"name": "Wren House / Kuwait Investment Authority", "bps": 1000}]},
+      {"country": "Pooled funds", "label": "Pooled funds", "bps": 612, "holders": [{"name": "Anchorage Ports LLP", "bps": 612}]}
+    ]
+  },
+  "sutton-ordinary": {
+    "entity": "Sutton Harbour Group",
+    "shortName": "Sutton",
+    "basis": "Ordinary shares by registered holder’s jurisdiction",
+    "markerLabel": "Sutton shares",
+    "date": "2026-09-10",
+    "issuerRecords": ["port-02", "port-04", "civil-02"],
+    "stakeRecords": [],
+    "registerAddendum": "UK-registered FB Investors LLP held 75.38% and Rotolok (Holdings) Limited held 5.18%. Guernsey-incorporated Crystal Amber Fund Limited held 9.78%. These figures describe the group’s published shareholder register on 10 September 2026.",
+    "note": "The UK figure combines two registered entities. FB Investors LLP has Canadian links. Its members’ ultimate national shares are unreported. The other holders’ 9.66% is the balance after the three published stakes.",
+    "sources": [
+      {"label": "Sutton Harbour · major shareholders", "url": "https://suttonharbourgroup.com/investors/"},
+      {"label": "FB Investors · UK registration", "url": "https://find-and-update.company-information.service.gov.uk/company/OC419889"},
+      {"label": "Rotolok · UK registration", "url": "https://find-and-update.company-information.service.gov.uk/company/01178138"},
+      {"label": "Crystal Amber · Guernsey incorporation", "url": "https://www.crystalamber.com/about/fund"}
+    ],
+    "portions": [
+      {"country": "United Kingdom", "label": "United Kingdom", "bps": 8056, "holders": [{"name": "FB Investors LLP", "bps": 7538}, {"name": "Rotolok (Holdings) Limited", "bps": 518}]},
+      {"country": "Guernsey", "label": "Guernsey", "bps": 978, "holders": [{"name": "Crystal Amber Fund Limited", "bps": 978}]},
+      {"country": null, "label": "Other holders", "bps": 966, "holders": []}
+    ]
+  }
+}

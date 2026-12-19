@@ -5,6 +5,8 @@ import html
 import json
 import re
 import xml.etree.ElementTree as ET
+from datetime import date
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,7 +72,70 @@ def json_write(path, obj):
     path.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + '\n')
 
 
-def kml_export(features, by_id):
+COUNTRY_CODES = {
+    'United Kingdom': 'gb', 'Canada': 'ca', 'United States': 'us', 'Singapore': 'sg',
+    'Belgium': 'be', 'Kuwait': 'kw', 'Jersey': 'je', 'Guernsey': 'gg',
+    'Australia': 'au', 'France': 'fr', 'Netherlands': 'nl',
+}
+ATLAS_URL = 'https://marslauncher.github.io/Plymouth_Dockyards/'
+
+
+def percent(bps):
+    return f'{bps / 100:.2f}'.rstrip('0').rstrip('.') + '%'
+
+
+def add_ownership(records, profiles):
+    """Keep property rights, owner-group equity, and operating-only interests distinct."""
+    by_id = {r['id']: r for r in records}
+    for key, profile in profiles.items():
+        date.fromisoformat(profile['date'])
+        parts = profile['portions']
+        assert sum(p['bps'] for p in parts) == 10000
+        assert len({p['country'] for p in parts}) == len(parts)
+        for part in parts:
+            assert type(part['bps']) is int and 0 < part['bps'] <= 10000
+            if part['holders']:
+                assert part['bps'] == sum(h['bps'] for h in part['holders'])
+            assert part['country'] in {None, 'Pooled funds', *COUNTRY_CODES}
+        for rid in profile['issuerRecords'] + profile['stakeRecords']:
+            by_id[rid].setdefault('share_profiles', []).append(key)
+        for rid in profile['issuerRecords']:
+            row = by_id[rid]
+            for part in parts:
+                if part['country']:
+                    roles = row['interests'].setdefault(part['country'], [])
+                    if 'Investment' not in roles:
+                        roles.append('Investment')
+            if 'registerAddendum' in profile:
+                row['evidence'] += ' ' + profile['registerAddendum']
+                row['description'] += ' Guernsey · registered fund investor.'
+            urls = {l['url'] for l in row['sources']}
+            row['sources'].extend(l for l in profile['sources'] if l['url'] not in urls)
+    for row in records:
+        links = {}
+        for country, roles in row['interests'].items():
+            kinds = []
+            if 'Property rights' in roles:
+                kinds.append('Property holder')
+            if country == 'United Kingdom' and row['id'] in {'civil-01', 'civil-04'}:
+                kinds.append('Business owner')
+            if 'Group structure' in roles and row['id'] in {'port-01', 'port-08', 'port-10'}:
+                kinds.append('Group parent')
+            if 'Investment' in roles and row['id'] != 'dev-02':
+                kinds.append('Investor')
+            if kinds:
+                links[country] = kinds
+        row['ownership_links'] = links
+
+
+def ownership_icon(links, profile_ids):
+    if profile_ids:
+        return profile_ids[0]
+    codes = sorted(COUNTRY_CODES[c] for c in links if c in COUNTRY_CODES)
+    return '-'.join(codes) or 'unverified'
+
+
+def kml_export(features, by_id, profiles):
     ns = 'http://www.opengis.net/kml/2.2'
     ET.register_namespace('', ns)
     def node(parent, tag, value=None, **attrs):
@@ -82,11 +147,13 @@ def kml_export(features, by_id):
     doc=node(top,'Document')
     node(doc,'name','Plymouth Dockyards · waterfront ownership')
     node(doc,'description','Locations associated with the 19 December 2026 ownership register. Points represent buildings, sites or neighbourhoods. See each location method.')
-    palette={'Ports & wharves':'ff5671ad','Marinas & boatyards':'ff7b7360','Historic estate':'ff4564a8',
-             'Workshops & offices':'ff637c43','District':'ff887564'}
-    for i,(category,color) in enumerate(palette.items()):
-        style=node(doc,'Style',id='site'+str(i))
-        icon=node(style,'IconStyle');node(icon,'color',color);node(icon,'scale','0.9')
+    for icon_name in sorted({f['properties']['ownership_icon'] for f in features}):
+        style = node(doc, 'Style', id='flag-' + icon_name)
+        icon_style = node(style, 'IconStyle')
+        node(icon_style, 'scale', '1.1')
+        icon = node(icon_style, 'Icon')
+        node(icon, 'href', ATLAS_URL + 'data/marker-icons/' + icon_name + '.png')
+        node(icon_style, 'hotSpot', x='0.5', y='0.5', xunits='fraction', yunits='fraction')
     folders={}
     for f in features:
         prop=f['properties']; area=prop['area']
@@ -94,8 +161,19 @@ def kml_export(features, by_id):
             folders[area]=node(doc,'Folder');node(folders[area],'name',area)
         mark=node(folders[area],'Placemark',id=prop['id'])
         node(mark,'name',prop['name'])
-        node(mark,'styleUrl','#site'+str(list(palette).index(prop['kind'])))
+        node(mark,'styleUrl','#flag-' + prop['ownership_icon'])
         info=[prop['precision']+' · '+prop['area'],prop['method'],'']
+        for country, roles in prop['ownership_links'].items():
+            info.append(country + ' · ' + ', '.join(roles))
+        if not prop['ownership_links']:
+            info.append('Owner country unverified.')
+        for profile_id in prop['share_profiles']:
+            profile = profiles[profile_id]
+            info.extend(['', profile['entity'] + ' · ' + profile['basis'] + ' · ' + profile['date']])
+            info.extend(part['label'] + ' ' + percent(part['bps']) for part in profile['portions'])
+            info.append(profile['note'])
+            info.extend(item['url'] for item in profile['sources'])
+        info.append('')
         for rid in prop['records']:
             r=by_id[rid]
             info.extend([r['name']+' — '+r['title'],r['holder'],r['description'],''])
@@ -106,14 +184,28 @@ def kml_export(features, by_id):
         for k in ['precision','method','countries','record_ids']:
             val=prop['records'] if k=='record_ids' else prop[k]
             data=node(ex,'Data',name=k);node(data,'value',' | '.join(val) if isinstance(val,list) else val)
+        data = node(ex, 'Data', name='ownership_countries')
+        node(data, 'value', ' | '.join(prop['ownership_links']) or 'Unverified')
         point=node(mark,'Point');node(point,'coordinates',','.join(str(x) for x in f['geometry']['coordinates'])+',0')
     ET.indent(top, space='  ')
-    ET.ElementTree(top).write(DATA / 'Plymouth_Dockyards.kml', encoding='utf-8', xml_declaration=True)
+    xml = ET.tostring(top, encoding='utf-8', xml_declaration=True)
+    (DATA / 'Plymouth_Dockyards.kml').write_bytes(xml)
+    icon_names = sorted({f['properties']['ownership_icon'] for f in features})
+    files = {'doc.kml': xml.replace((ATLAS_URL + 'data/marker-icons/').encode(), b'icons/')}
+    for name in icon_names:
+        files['icons/' + name + '.png'] = (DATA / 'marker-icons' / (name + '.png')).read_bytes()
+    with zipfile.ZipFile(DATA / 'Plymouth_Dockyards.kmz', 'w') as archive:
+        for name, data in files.items():
+            entry = zipfile.ZipInfo(name)
+            entry.compress_type = zipfile.ZIP_DEFLATED
+            archive.writestr(entry, data)
 
 
 def main():
     collection=json.loads((DATA / 'places.geojson').read_text())
     features=collection['features']; records=extract_register(); by_id={r['id']:r for r in records}
+    profiles = json.loads((DATA / 'share-disclosures.json').read_text())
+    add_ownership(records, profiles)
     ids=[f['properties']['id'] for f in features]
     assert len(ids)==len(set(ids))
     linked={rid for f in features for rid in f['properties']['records']}
@@ -125,8 +217,15 @@ def main():
         assert p['sources'] and p['precision'] in {'Building','Site','Approximate','District'}
         p['countries']=sorted({c for rid in p['records'] for c in by_id[rid]['interests']})
         p['interest_types']=sorted({v for rid in p['records'] for vs in by_id[rid]['interests'].values() for v in vs})
+        links = {}
         for rid in p['records']:
-            by_id[rid].setdefault('places', []).append(p['id'])
+            row = by_id[rid]
+            row.setdefault('places', []).append(p['id'])
+            for country, roles in row['ownership_links'].items():
+                links[country] = list(dict.fromkeys(links.get(country, []) + roles))
+        p['ownership_links'] = links
+        p['share_profiles'] = [key for key in profiles if any(key in by_id[rid].get('share_profiles', []) for rid in p['records'])]
+        p['ownership_icon'] = ownership_icon(links, p['share_profiles'])
     json_write(DATA / 'places.geojson',collection)
     json_write(DATA / 'ownership.json',records)
     with (DATA / 'ownership.csv').open('w',newline='',encoding='utf-8-sig') as out:
@@ -141,9 +240,9 @@ def main():
             'Hamoaze':[50.3662,-4.1835],'Plymouth Sound':[50.3508,-4.1495],
             'Cattewater':[50.3614,-4.1188],'River Plym':[50.3748,-4.1032],'Cremyll':[50.3602,-4.1813],
             'River Tamar':[50.3817,-4.198],'Barbican':[50.3699,-4.1365]}
-    payload=dict(edition=EDITION,types=list(TYPE.values()),features=features,records=records,labels=labels)
+    payload=dict(edition=EDITION,types=list(TYPE.values()),features=features,records=records,labels=labels,shareProfiles=profiles)
     (ROOT/'assets'/'catalog.js').write_text('window.PLY_ATLAS='+json.dumps(payload,ensure_ascii=False,separators=(',',':'))+';\n')
-    kml_export(features,by_id)
+    kml_export(features,by_id,profiles)
     print(f'{len(records)} records, {len(features)} locations, {sum(len(r["places"]) for r in records)} links')
 
 
